@@ -1,8 +1,8 @@
 # Eye-Movement Modelling & Advanced AI | GazeBase v2.0
 
-![Eye-Movement Modelling gaze-task modelling workflow, source provenance, model families and reserved evaluation](images/study_overview.svg)
+![GazeBase cohort, participant-disjoint split, eight model families and observed frozen Test comparison](images/study_overview.svg)
 
-*Figure 1. Five-stage Eye-Movement Modelling workflow on the completed 100-person main cohort. The eight fixed candidate models have compatible Validation results, the predefined primary selection precedes Test, and the observed main Test comprises 80 original recordings from 20 independent people. Measured source traces and schematic elements are distinguished.*
+*Figure 1. The completed 100-person main cohort, participant-disjoint roles, eight fixed model families and recorded frozen Test Macro F1. The Validation-selected Logistic Regression remains the primary model (80/80 Test recordings from 20 people); the other Test scores are secondary comparisons. Measured source gaze and schematic elements are distinguished.*
 
 **Aim:** Compare engineered record-level gaze features with compact temporal models for four-class GazeBase **recording-protocol identity** (FXS, HSS, RAN, TEX), not cognition, comprehension or clinical status. **The 100-person main study has now completed Notebooks 01–05** using 400 source recordings, 9,600 temporal windows, eight compatible Validation models and a reserved 20-person Test. The **Validation-selected Logistic Regression classified all 80 main Test recordings correctly** (Accuracy and Macro F1 **1.000**). This bounded within-source result does not establish generalisation across sessions, stimuli, devices or populations.
 
@@ -40,7 +40,7 @@ These five notebooks form one task-recognition study. **Notebooks 01–05 have c
 | [04 — GRU and Transformer](code/notebooks/04_gru_and_transformer_models.ipynb) | **Executed on 100 people:** GRU **59/64** (Macro F1 **0.920940**, epoch 7) and Transformer **63/64** (Macro F1 **0.984360**, epoch 8) on 16 independent Validation participants; 3,780/33,764 parameters | `04_gru.pt`, `04_transformer.pt`, 64-row predictions, histories, figures and `04_neural_validation_metrics.csv` (10 files) |
 | [05 — Robustness and Final Evaluation](code/notebooks/05_robustness_and_final_evaluation.ipynb) | **Executed on 100 people:** selected Logistic Regression using 64 Validation records, then evaluated all eight frozen models on **80 Test records from 20 people**; primary achieved **80/80** and Macro F1 **1.000**. The selected model's pupil-feature masking left Validation Macro F1 **1.000 → 1.000** | `05_model_selection.csv`, 640-row Test predictions, eight-model Test metrics, 160 person-level rows, Validation robustness table and four plots (nine stage files) |
 
-A separate editable five-band figure accompanies each notebook in [`images/`](images/). The [overview](images/study_overview.svg) now describes the completed main study. The Notebook 05 figure presents current 100-person selection and Test evidence;
+Each notebook has an editable five-band scientific figure: [01 — source and splits](images/01_data_and_experimental_protocol.svg), [02 — classical models](images/02_statistical_and_classical_ml.svg), [03 — CNN and TCN](images/03_cnn_and_tcn_models.svg), [04 — GRU and Transformer](images/04_gru_and_transformer_models.svg), and [05 — final evaluation](images/05_robustness_and_final_evaluation.svg). Model diagrams are schematic representations of the implemented methods; numerical plots and comparisons derive from the recorded outputs. The [study overview](images/study_overview.svg) summarises the completed main experiment.
 
 ## 3. Main Results
 
