@@ -6,6 +6,8 @@ A Python research programme exploring gaze signals, eye-movement modelling, EEG�
 
 ## Research projects
 
+**Suggested reading order.** Start with Study 01 to see how raw gaze samples become eye events and scanpaths. Continue with Study 02 to see how gaze recordings are used to classify tasks. Then explore Studies 03–05 in the order shown, or go directly to the application that interests you. Each study can be run independently. Open its **Overview** first, then **Methods and evidence** for the experimental details.
+
 | Study | Dataset and research scope | Explore |
 | --- | --- | --- |
 | **01. Eye-Tracking Foundations & Signal Analysis** | GazeBase: gap-aware preprocessing, provisional eye-event detection, scanpaths and participant-level statistics | [Overview](eye_tracking_foundations/README.md) · [Methods and evidence](eye_tracking_foundations/RESEARCH_METHODS_AND_EVIDENCE.md) · [Workflow](eye_tracking_foundations/images/study_overview.svg) |
