@@ -97,7 +97,7 @@
       <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">SIGNAL PREPARATION</text>
       <g id="evidence-content-2" data-slot="scientific-content">
         <text id="text-035" x="792.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-2">EEG features on 16 channels</text>
-        <text id="text-036" x="792.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-2">Six two-second bins</text>
+        <text id="text-036" x="792.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-2">Six two-second bins per window</text>
         <text id="text-037" x="792.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-2">No feature exclusions</text>
       </g>
     </g>
@@ -161,9 +161,10 @@
       <rect id="workflow-node-3" x="746" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.8"/>
       <text id="text-063" x="850" y="636" class="workflow-id" text-anchor="middle" data-container="workflow-node-3">03</text>
       <text id="text-064" x="850" y="662" class="workflow-heading" text-anchor="middle" data-container="workflow-node-3">Features Done</text>
-      <text id="text-065" x="850" y="684" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">630 paired feature rows</text>
-      <text id="text-066" x="850" y="704" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">EEG / eye: 6×4 bins</text>
-      <text id="text-067" x="850" y="724" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">One constant gaze field</text>
+      <text id="text-065" x="850" y="681" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">630 paired feature rows</text>
+      <text id="text-066" x="850" y="698" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">6 two-second bins per window</text>
+      <text id="bin-features" x="850" y="715" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">4 features/bin per modality</text>
+      <text id="text-067" x="850" y="732" class="workflow-body" text-anchor="middle" data-container="workflow-node-3">One constant gaze field</text>
     </g>
     <path id="workflow-connector-3" d="M960 679 H974" fill="none" stroke="#245E9D" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
     <g id="workflow-process-4">

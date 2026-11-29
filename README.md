@@ -37,7 +37,7 @@ Eye-Tracking-Neurocognitive-Intelligence/
 ├── eeg_eye_tracking_fusion/
 ├── vision_based_gaze_estimation/
 ├── reading_comprehension_modelling/
-├── tests/                        # Synthetic software/data contracts
+├── tests/                        # Automated software tests for data handling and evaluation code
 └── LICENSE
 ```
 
@@ -45,7 +45,7 @@ Each study contains a README, scientific methods and evidence, notebooks, source
 
 ## Explore and reproduce the research
 
-Clone the repository and choose a study from the table above. Its README describes the notebook sequence, required inputs and results. The [dataset guide](data/README.md) identifies original sources and access conditions. The notebooks contain environment setup and analysis code; install the root or study-specific requirements as appropriate. Review the saved results without retraining, or run the relevant notebook sequence in order to regenerate the required inputs and outputs. The ZuCo saved classical pipelines require scikit-learn 1.6.1.
+Clone the repository and choose a study from the table above. Its README describes the notebook sequence, required inputs and results. The [dataset guide](data/README.md) identifies original sources and access conditions. The notebooks contain environment setup and analysis code; install the root or study-specific requirements as appropriate. Review the saved results without retraining, or run the relevant notebook sequence in order to regenerate the required inputs and outputs. The general scikit-learn requirement is `>=1.6,<2`. To load the saved ZuCo classical pipelines, use the training version, scikit-learn 1.6.1, specified in the [ZuCo requirements](eeg_eye_tracking_fusion/requirements.txt).
 
 ## Scientific scope and future directions
 

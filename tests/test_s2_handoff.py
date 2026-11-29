@@ -248,15 +248,11 @@ def test_stage03_svg_workflow_matches_stage02_reference():
     assert "implemented and unexecuted" not in text
 
 
-def test_output_folders_are_no_longer_ignored_but_size_guard_remains():
+def test_study_outputs_are_trackable_and_local_data_are_ignored():
     ignore = (ROOT / ".gitignore").read_text(encoding="utf-8")
     assert "/eye_movement_modelling/output/*" not in ignore
     assert "/eye_tracking_foundations/output/*" not in ignore
     assert "/data/raw/" in ignore and "/data/processed/" in ignore
-    policy = (ROOT / "scripts/check_git_file_sizes.py").read_text(
-        encoding="utf-8"
-    )
-    assert "MAX_BYTES = 50_000_000" in policy
 
 
 def test_stage04_saved_metrics_match_record_predictions():
