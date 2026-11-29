@@ -56,3 +56,7 @@ The studies address distinct analytical questions. Repeated windows, images or t
 ## References and licensing
 
 Repository code and documentation use the [MIT licence](LICENSE); original data and data-derived materials remain subject to their source terms. See the [dataset guide](data/README.md) and the individual scientific documents for source attribution and restrictions.
+
+## Project contact
+
+Reza Saadatyar · [R.Saadatyar90@gmail.com](mailto:R.Saadatyar90@gmail.com)
