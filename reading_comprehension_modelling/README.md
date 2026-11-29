@@ -1,8 +1,8 @@
 # Reading Comprehension & Neurocognitive Modelling | OneStop
 
-![OneStop study-wide workflow from paragraph-reading reports to matched gaze and text prediction and held-out evaluation](images/study_overview.svg)
+![OneStop eligible cohort, participant-disjoint protocols, fixed model families and recorded Validation-selected Test results](images/study_overview.svg)
 
-*Figure 1. Five-stage OneStop workflow: source and protocol (01), reading behaviour and features (02), classical and lexical modelling (03), sequential neural modelling (04), and matched held-out evaluation (05). The source gaze illustration is schematic; the cohort, model counts and evaluation results are derived from the saved study outputs.*
+*Figure 1. Five-stage OneStop workflow, including observed eligibility and class support, participant-disjoint protocols, fixed model families, Validation-selected Test Macro F1 and the paired TF-IDF fusion-minus-text contrasts. The source and method diagrams are schematic; quantitative evidence is derived from recorded study outputs. The two protocols have different Test cohorts, and secondary comparisons do not change the primary model choices.*
 
 **Aim:** Examine whether paragraph-phase eye movements add predictive information about a subsequent reading-comprehension response beyond the presented text. The five notebooks analyse **9,718 eligible ordinary-reading trials from 180 participants and 30 articles**, comparing 19 candidates in each of two participant-disjoint protocols.
 
@@ -44,7 +44,7 @@ The five notebooks form one executed ordinary-reading study. Both modelling stag
 | [04 — Sequential and Multimodal Models](code/notebooks/04_sequential_and_multimodal_models.ipynb) | CNN, GRU, Transformer and MLP; 14 fits and **58,954 scores** | Five files: scores, epoch histories, selected configurations, Validation metrics and curves |
 | [05 — Generalisation and Final Evaluation](code/notebooks/05_generalisation_and_final_evaluation.ipynb) | Matched evaluation of **160,018 scores**; participant/difficulty summaries, bootstrap and calibration | Eleven files: eight CSV tables and three plots |
 
-Notebooks 03 and 04 share the trial features and participant assignments from Notebooks 01–02; they independently produce candidate scores for Notebook 05. The [study-wide workflow](images/study_overview.svg) and five notebook-specific editable scientific diagrams in [`images/`](images/) illustrate the design.
+Notebooks 03 and 04 share the trial features and participant assignments from Notebooks 01–02; they independently produce candidate scores for Notebook 05. The [study-wide workflow](images/study_overview.svg) and the five editable notebook-specific scientific figures illustrate the implemented design and recorded evidence: [01 — source and protocols](images/01_onestop_dataset_and_protocol.svg), [02 — reading behaviour and associations](images/02_reading_behaviour_and_statistics.svg), [03 — classical and lexical models](images/03_classical_ml_and_text_baselines.svg), [04 — sequential encoders and learning curves](images/04_sequential_and_multimodal_models.svg), and [05 — final evaluation and uncertainty](images/05_generalisation_and_final_evaluation.svg). Method schematics are distinguished from numerical charts derived from saved outputs.
 
 ## 3. Main Results
 

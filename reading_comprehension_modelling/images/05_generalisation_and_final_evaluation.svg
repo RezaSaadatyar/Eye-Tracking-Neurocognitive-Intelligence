@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">05 | Generalisation, Robustness and Final Evaluation</title><desc id="desc">Matched score reconciliation | Held-out evaluation | Conditional participant uncertainty. Methodological schematics, not empirical results.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">05 | Generalisation, Robustness and Final Evaluation</title><desc id="desc">Validation-selected primary results, observed confusion counts, paired participant bootstrap comparisons and recorded calibration bins for OneStop internal Test cohorts. Secondary comparisons do not change selection.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
 <rect x="0" y="0" width="1700" height="816" rx="20" fill="#F4F9FD" stroke="none" stroke-width="1.5"/>
 <g id="band-0-header">
 <text x="30" y="38" class="title" text-anchor="start">05 | Generalisation, Robustness and Final Evaluation</text>
-<text x="30" y="67" class="sub" text-anchor="start">Matched score reconciliation | Held-out evaluation | Conditional participant uncertainty</text>
+<text x="30" y="67" class="sub" text-anchor="start">19 candidates per protocol | A: 1,944 Test trials | B: 3,240 Test trials | Frozen selection</text>
 </g>
 <g id="band-1-context">
 <rect x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -61,80 +61,13 @@
 <text x="54" y="469" class="focus-body" text-anchor="start">Participant-disjoint roles</text>
 <text x="54" y="508" class="qual" text-anchor="start">Pre-answer information</text>
 </g>
-<g id="evidence-panel-1">
-<rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/>
-<text x="454" y="294" class="panel" text-anchor="middle">PREDICTION ALIGNMENT</text>
-<g data-diagram="join" aria-label="Methodological schematic">
-<rect x="314" y="331" width="132" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="380" y="350" class="chart" text-anchor="middle">Classical</text>
-<rect x="462" y="331" width="132" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="528" y="350" class="chart" text-anchor="middle">Neural</text>
-<path d="M380 360V376H454V390" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M528 360V376H454" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="394" y="392" width="120" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="454" y="411" class="chart" text-anchor="middle">Trial key</text>
-</g>
-<text x="308" y="480" class="body" text-anchor="start">Exactly one score per model / trial</text>
-<text x="308" y="501" class="body" text-anchor="start">Join fixed labels and participant roles</text>
-</g>
-<g id="evidence-panel-2">
-<rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/>
-<text x="792" y="294" class="panel" text-anchor="middle">MODEL SELECTION</text>
-<g data-diagram="flow" aria-label="Methodological schematic">
-<rect x="650" y="365" width="84" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="692" y="384" class="chart" text-anchor="middle">Val F1</text>
-<path d="M737 379H747" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="750" y="365" width="84" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="792" y="384" class="chart" text-anchor="middle">Select</text>
-<path d="M837 379H847" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="850" y="365" width="84" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="892" y="384" class="chart" text-anchor="middle">Test</text>
-</g>
-<text x="646" y="480" class="body" text-anchor="start">Select before Test metrics</text>
-<text x="646" y="501" class="body" text-anchor="start">Other comparisons are descriptive</text>
-</g>
-<g id="evidence-panel-3">
-<rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/>
-<text x="1130" y="294" class="panel" text-anchor="middle">ROBUSTNESS</text>
-<g data-diagram="branch" aria-label="Methodological schematic">
-<rect x="1068" y="328" width="124" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1130" y="347" class="chart" text-anchor="middle">Held-out scores</text>
-<path d="M1130 370H1032V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="987.3333333333334" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1032" y="405" class="chart" text-anchor="middle">Person</text>
-<path d="M1130 357V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1085.3333333333333" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1130" y="405" class="chart" text-anchor="middle">Difficulty</text>
-<path d="M1130 370H1228V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1183.3333333333333" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1228" y="405" class="chart" text-anchor="middle">Protocol</text>
-</g>
-<text x="984" y="480" class="body" text-anchor="start">Report class and trial support</text>
-<text x="984" y="501" class="body" text-anchor="start">Protocols have different Test cohorts</text>
-</g>
-<g id="evidence-panel-4">
-<rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/>
-<text x="1484" y="294" class="panel" text-anchor="middle">UNCERTAINTY AND CALIBRATION</text>
-<g data-diagram="flow" aria-label="Methodological schematic">
-<rect x="1326" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1373.3333333333333" y="384" class="chart" text-anchor="middle">People</text>
-<path d="M1423.6666666666667 379H1433.6666666666667" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1436.6666666666667" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1484" y="384" class="chart" text-anchor="middle">Resample</text>
-<path d="M1534.3333333333335 379H1544.3333333333335" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1547.3333333333333" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1594.6666666666665" y="384" class="chart" text-anchor="middle">Interval</text>
-</g>
-<text x="1322" y="480" class="body" text-anchor="start">Paired participant bootstrap</text>
-<text x="1322" y="501" class="body" text-anchor="start">Brier score and fixed score bins</text>
-</g>
+<g id="evidence-panel-1"><rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/><text x="454" y="294" class="panel" text-anchor="middle">FROZEN PRIMARY RESULTS</text><g id="evidence-content-1" transform="translate(306 319)"><text x="0" y="12" class="body" text-anchor="start">Frozen primary per protocol: Macro F1</text><circle cx="4" cy="27" r="4" fill="#236CDE"/><text x="13" y="31" class="chart" text-anchor="start">Validation</text><circle cx="119" cy="27" r="4" fill="#E87929"/><text x="128" y="31" class="chart" text-anchor="start">Test</text><text x="0" y="49" class="qual" text-anchor="start">A: TF-IDF fusion</text><rect x="0" y="58" width="239" height="10" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="0" y="58" width="133.13700990104041" height="10" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><text x="296" y="67" class="chart" text-anchor="end">0.5571</text><rect x="0" y="74" width="239" height="10" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="0" y="74" width="132.69099394522726" height="10" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="296" y="83" class="chart" text-anchor="end">0.5552</text><text x="0" y="111" class="qual" text-anchor="start">B: TF-IDF text</text><rect x="0" y="120" width="239" height="10" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="0" y="120" width="136.2802246376812" height="10" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><text x="296" y="129" class="chart" text-anchor="end">0.5702</text><rect x="0" y="136" width="239" height="10" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="0" y="136" width="120.33169241215414" height="10" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="296" y="145" class="chart" text-anchor="end">0.5035</text><text x="0" y="175" class="body" text-anchor="start">19 candidates each; 160,018 saved scores</text><text x="0" y="193" class="qual" text-anchor="start">Test does not change model selection</text></g></g>
+<g id="evidence-panel-2"><rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/><text x="792" y="294" class="panel" text-anchor="middle">SELECTED TEST CONFUSION</text><g id="evidence-content-2" transform="translate(644 319)"><text x="0" y="12" class="body" text-anchor="start">Primary Test confusion counts</text><text x="73" y="34" class="qual" text-anchor="middle">A: 36 people</text><text x="73" y="48" class="chart" text-anchor="middle">Predicted I / C</text><rect x="22" y="56" width="55" height="34" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="49.5" y="77" class="chart" text-anchor="middle">229</text><rect x="82" y="56" width="55" height="34" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="109.5" y="77" class="chart" text-anchor="middle">149</text><rect x="22" y="94" width="55" height="34" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="49.5" y="115" class="chart" text-anchor="middle">587</text><rect x="82" y="94" width="55" height="34" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="109.5" y="115" class="chart" text-anchor="middle">979</text><text x="1" y="77" class="chart" text-anchor="start">I</text><text x="1" y="115" class="chart" text-anchor="start">C</text><text x="73" y="145" class="chart" text-anchor="middle">1,944 trials</text><text x="225" y="34" class="qual" text-anchor="middle">B: 60 people</text><text x="225" y="48" class="chart" text-anchor="middle">Predicted I / C</text><rect x="174" y="56" width="55" height="34" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="201.5" y="77" class="chart" text-anchor="middle">189</text><rect x="234" y="56" width="55" height="34" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="261.5" y="77" class="chart" text-anchor="middle">429</text><rect x="174" y="94" width="55" height="34" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="201.5" y="115" class="chart" text-anchor="middle">741</text><rect x="234" y="94" width="55" height="34" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="261.5" y="115" class="chart" text-anchor="middle">1881</text><text x="153" y="77" class="chart" text-anchor="start">I</text><text x="153" y="115" class="chart" text-anchor="start">C</text><text x="225" y="145" class="chart" text-anchor="middle">3,240 trials</text><text x="0" y="170" class="body" text-anchor="start">Rows observed; I = incorrect, C = correct</text><text x="0" y="193" class="qual" text-anchor="start">A: 36 people; B: 60 people</text></g></g>
+<g id="evidence-panel-3"><rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/><text x="1130" y="294" class="panel" text-anchor="middle">PAIRED MODALITY CONTRASTS</text><g id="evidence-content-3" transform="translate(982 319)"><text x="0" y="12" class="body" text-anchor="start">Fusion minus text: Test Macro F1</text><circle cx="4" cy="26" r="4" fill="#236CDE"/><text x="13" y="30" class="chart" text-anchor="start">A</text><circle cx="58" cy="26" r="4" fill="#E87929"/><text x="67" y="30" class="chart" text-anchor="start">B</text><path d="M121.1111111111111 39L121.1111111111111 158" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="121.1111111111111" y="174" class="chart" text-anchor="middle">-0.10</text><path d="M173.88888888888889 39L173.88888888888889 158" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="173.88888888888889" y="174" class="chart" text-anchor="middle">-0.05</text><path d="M226.66666666666666 39L226.66666666666666 158" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><text x="226.66666666666666" y="174" class="chart" text-anchor="middle">0.00</text><path d="M279.44444444444446 39L279.44444444444446 158" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="279.44444444444446" y="174" class="chart" text-anchor="middle">0.05</text><text x="0" y="55" class="chart" text-anchor="start">Logistic</text><path d="M185.14076436551235 47L257.688467984147 47" fill="none" stroke="#236CDE" stroke-width="1.8" stroke-linecap="round"/><circle cx="222.92275775558454" cy="47" r="3" fill="#236CDE"/><path d="M232.1425785224843 56L265.0517635152295 56" fill="none" stroke="#E87929" stroke-width="1.8" stroke-linecap="round"/><circle cx="249.11416175484575" cy="56" r="3" fill="#E87929"/><text x="0" y="83" class="chart" text-anchor="start">Forest</text><path d="M112.99682092785687 75L200.19200050573465 75" fill="none" stroke="#236CDE" stroke-width="1.8" stroke-linecap="round"/><circle cx="157.21719228602035" cy="75" r="3" fill="#236CDE"/><path d="M138.741872786764 84L187.0370126869808 84" fill="none" stroke="#E87929" stroke-width="1.8" stroke-linecap="round"/><circle cx="163.38687393719542" cy="84" r="3" fill="#E87929"/><text x="0" y="111" class="chart" text-anchor="start">XGBoost</text><path d="M189.6864704298922 103L251.4453137077516 103" fill="none" stroke="#236CDE" stroke-width="1.8" stroke-linecap="round"/><circle cx="221.5022806789774" cy="103" r="3" fill="#236CDE"/><path d="M233.6450160473484 112L277.5389930291273 112" fill="none" stroke="#E87929" stroke-width="1.8" stroke-linecap="round"/><circle cx="256.38724308844814" cy="112" r="3" fill="#E87929"/><text x="0" y="139" class="chart" text-anchor="start">TF-IDF</text><path d="M205.3721434605434 131L252.4799479436397 131" fill="none" stroke="#236CDE" stroke-width="1.8" stroke-linecap="round"/><circle cx="230.4942679246269" cy="131" r="3" fill="#236CDE"/><path d="M232.13547416668655 140L272.055819963615 140" fill="none" stroke="#E87929" stroke-width="1.8" stroke-linecap="round"/><circle cx="252.9524475127713" cy="140" r="3" fill="#E87929"/><text x="0" y="193" class="qual" text-anchor="start">95% paired participant intervals; secondary</text></g></g>
+<g id="evidence-panel-4"><rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/><text x="1484" y="294" class="panel" text-anchor="middle">SCORE CALIBRATION</text><g id="evidence-content-4" transform="translate(1320 319)"><text x="0" y="12" class="body" text-anchor="start">Selected-model Test score calibration</text><circle cx="4" cy="26" r="4" fill="#236CDE"/><text x="13" y="30" class="chart" text-anchor="start">A: fusion</text><circle cx="124" cy="26" r="4" fill="#E87929"/><text x="133" y="30" class="chart" text-anchor="start">B: text</text><path d="M38 44L38 145" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><path d="M38 145L298 145" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="38" y="159" class="chart" text-anchor="middle">0.0</text><text x="33" y="149" class="chart" text-anchor="end">0.0</text><path d="M168 44L168 145" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><path d="M38 94.5L298 94.5" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="168" y="159" class="chart" text-anchor="middle">0.5</text><text x="33" y="98.5" class="chart" text-anchor="end">0.5</text><path d="M298 44L298 145" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><path d="M38 44L298 44" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="298" y="159" class="chart" text-anchor="middle">1.0</text><text x="33" y="48" class="chart" text-anchor="end">1.0</text><path d="M38 145L298 44" fill="none" stroke="#66879D" stroke-width="1.2" stroke-linecap="round"/><path d="M38 44L38 145" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><path d="M38 145L298 145" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><circle cx="83.8050741016435" cy="84.4" r="3.5" fill="#236CDE"/><circle cx="104.58061785374056" cy="79.9261744966443" r="3.5" fill="#236CDE"/><circle cx="129.9730906800351" cy="73.66433566433567" r="3.5" fill="#236CDE"/><circle cx="155.62121760803444" cy="67.50138504155125" r="3.5" fill="#236CDE"/><circle cx="181.03481402351852" cy="63.11448598130842" r="3.5" fill="#236CDE"/><circle cx="205.7937674934739" cy="55.11" r="3.5" fill="#236CDE"/><circle cx="232.98281396370993" cy="55.04048582995952" r="3.5" fill="#236CDE"/><circle cx="256.90358486863863" cy="48.455882352941174" r="3.5" fill="#236CDE"/><circle cx="274.70921295224105" cy="55.88235294117648" r="3.5" fill="#236CDE"/><circle cx="135.28006498826568" cy="61.95555555555556" r="3.5" fill="#E87929"/><circle cx="157.91917940231178" cy="64.80119047619048" r="3.5" fill="#E87929"/><circle cx="179.4758312685871" cy="66.08861788617887" r="3.5" fill="#E87929"/><circle cx="206.86181701587984" cy="59.486666666666665" r="3.5" fill="#E87929"/><circle cx="228.6539065198139" cy="56.34444444444445" r="3.5" fill="#E87929"/><text x="168" y="173" class="chart" text-anchor="middle">Mean score (x); observed correct fraction (y)</text><text x="0" y="193" class="qual" text-anchor="start">Brier: A 0.2273; B 0.2218; poor calibration</text></g></g>
 <rect x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
 <circle cx="324" cy="552" r="8" fill="#245E9D"/>
-<text x="342" y="556" class="note" text-anchor="start">Predictors are restricted to information available during ordinary paragraph reading; diagrams show methods, not measured results.</text>
+<text x="342" y="556" class="note" text-anchor="start">A and B have different Test cohorts. Bootstrap intervals condition on fitted predictions; calibration is descriptive, without recalibration.</text>
 </g>
 <g id="band-3-workflow">
 <rect x="24" y="588" width="1652" height="174" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -142,43 +75,43 @@
 <rect x="38" y="613" width="208" height="132" rx="15" fill="#173453" stroke="#173453" stroke-width="1.5"/>
 <text x="142" y="636" class="terminal-id" text-anchor="middle">INPUT</text>
 <text x="142" y="662" class="terminal-title" text-anchor="middle">Prediction scores</text>
-<text x="142" y="690" class="terminal-body" text-anchor="middle">Source-linked inputs</text>
+<text x="142" y="690" class="terminal-body" text-anchor="middle">160,018 matched scores</text>
 </g>
 <g id="workflow-node-1">
 <rect x="274" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="378" y="636" class="node-id" text-anchor="middle">01</text>
 <text x="378" y="662" class="node-title" text-anchor="middle">Reconcile</text>
-<text x="378" y="690" class="node-body" text-anchor="middle">Trial and role coverage</text>
+<text x="378" y="690" class="node-body" text-anchor="middle">19 candidates / protocol</text>
 </g>
 <g id="workflow-node-2">
 <rect x="510" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="614" y="636" class="node-id" text-anchor="middle">02</text>
 <text x="614" y="662" class="node-title" text-anchor="middle">Select</text>
-<text x="614" y="690" class="node-body" text-anchor="middle">Validation Macro F1</text>
+<text x="614" y="690" class="node-body" text-anchor="middle">A fusion; B text (TF-IDF)</text>
 </g>
 <g id="workflow-node-3">
 <rect x="746" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="850" y="636" class="node-id" text-anchor="middle">03</text>
 <text x="850" y="662" class="node-title" text-anchor="middle">Score</text>
-<text x="850" y="690" class="node-body" text-anchor="middle">Held-out metrics</text>
+<text x="850" y="690" class="node-body" text-anchor="middle">A 1,944; B 3,240 trials</text>
 </g>
 <g id="workflow-node-4">
 <rect x="982" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1086" y="636" class="node-id" text-anchor="middle">04</text>
 <text x="1086" y="662" class="node-title" text-anchor="middle">Resample</text>
-<text x="1086" y="690" class="node-body" text-anchor="middle">Paired participant counts</text>
+<text x="1086" y="690" class="node-body" text-anchor="middle">1,000 paired draws</text>
 </g>
 <g id="workflow-node-5">
 <rect x="1218" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1322" y="636" class="node-id" text-anchor="middle">05</text>
 <text x="1322" y="662" class="node-title" text-anchor="middle">Interpret</text>
-<text x="1322" y="690" class="node-body" text-anchor="middle">Calibration diagnostics</text>
+<text x="1322" y="690" class="node-body" text-anchor="middle">Fixed score bins; no refit</text>
 </g>
 <g id="workflow-node-6">
 <rect x="1454" y="613" width="208" height="132" rx="15" fill="#176363" stroke="#176363" stroke-width="1.5"/>
 <text x="1558" y="636" class="terminal-id" text-anchor="middle">OUTPUT</text>
 <text x="1558" y="662" class="terminal-title" text-anchor="middle">Final metrics</text>
-<text x="1558" y="690" class="terminal-body" text-anchor="middle">Current study artefacts</text>
+<text x="1558" y="690" class="terminal-body" text-anchor="middle">Test and uncertainty tables</text>
 </g>
 <g id="connectors">
 <path d="M252 679H266" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>

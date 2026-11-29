@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">04 | Sequential Modelling and Gaze–Text Fusion</title><desc id="desc">Ordered fixation sequences | Masked encoders | Validation checkpoint selection. Methodological schematics, not empirical results.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">04 | Sequential Modelling and Gaze–Text Fusion</title><desc id="desc">Implemented alternative CNN, GRU and Transformer encoders, fusion head and actual recorded Validation histories for the leading neural candidates in each protocol.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
 <rect x="0" y="0" width="1700" height="816" rx="20" fill="#F4F9FD" stroke="none" stroke-width="1.5"/>
 <g id="band-0-header">
 <text x="30" y="38" class="title" text-anchor="start">04 | Sequential Modelling and Gaze–Text Fusion</text>
-<text x="30" y="67" class="sub" text-anchor="start">Ordered fixation sequences | Masked encoders | Validation checkpoint selection</text>
+<text x="30" y="67" class="sub" text-anchor="start">Seven neural candidates per protocol | 14 fits | 133 recorded epochs | Validation checkpoints</text>
 </g>
 <g id="band-1-context">
 <rect x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -61,83 +61,13 @@
 <text x="54" y="469" class="focus-body" text-anchor="start">Participant-disjoint roles</text>
 <text x="54" y="508" class="qual" text-anchor="start">Pre-answer information</text>
 </g>
-<g id="evidence-panel-1">
-<rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/>
-<text x="454" y="294" class="panel" text-anchor="middle">SEQUENCE INPUT</text>
-<g data-diagram="sequence" aria-label="Methodological schematic">
-<rect x="310" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="335.8" y="369" class="chart" text-anchor="middle">F1</text>
-<rect x="368.6" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="394.40000000000003" y="369" class="chart" text-anchor="middle">F2</text>
-<rect x="427.2" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="453" y="369" class="chart" text-anchor="middle">F3</text>
-<rect x="485.8" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="511.6" y="369" class="chart" text-anchor="middle">F4</text>
-<rect x="544.4" y="350" width="51.6" height="29" rx="5" fill="#F4F9FD" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="570.1999999999999" y="369" class="chart" text-anchor="middle">Pad</text>
-<text x="454" y="407" class="chart" text-anchor="middle">Valid mask: 1  1  1  1  0</text>
-</g>
-<text x="308" y="480" class="body" text-anchor="start">Four input channels and valid mask</text>
-<text x="308" y="501" class="body" text-anchor="start">Training-only sequence scaling</text>
-</g>
-<g id="evidence-panel-2">
-<rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/>
-<text x="792" y="294" class="panel" text-anchor="middle">GAZE ENCODERS</text>
-<g data-diagram="branch" aria-label="Methodological schematic">
-<rect x="730" y="328" width="124" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="792" y="347" class="chart" text-anchor="middle">Fixation sequence</text>
-<path d="M792 370H694V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="649.3333333333334" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="694" y="405" class="chart" text-anchor="middle">CNN</text>
-<path d="M792 357V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="747.3333333333334" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="792" y="405" class="chart" text-anchor="middle">GRU</text>
-<path d="M792 370H890V384" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="845.3333333333334" y="386" width="89.33333333333333" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="890" y="405" class="chart" text-anchor="middle">Attention</text>
-</g>
-<text x="646" y="480" class="body" text-anchor="start">Three alternative encoder families</text>
-<text x="646" y="501" class="body" text-anchor="start">Masked sequence pooling</text>
-</g>
-<g id="evidence-panel-3">
-<rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/>
-<text x="1130" y="294" class="panel" text-anchor="middle">GAZE–TEXT FUSION</text>
-<g data-diagram="join" aria-label="Methodological schematic">
-<rect x="990" y="331" width="132" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1056" y="350" class="chart" text-anchor="middle">Gaze</text>
-<rect x="1138" y="331" width="132" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1204" y="350" class="chart" text-anchor="middle">Text</text>
-<path d="M1056 360V376H1130V390" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M1204 360V376H1130" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="1070" y="392" width="120" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1130" y="411" class="chart" text-anchor="middle">Head</text>
-</g>
-<text x="984" y="480" class="body" text-anchor="start">Concatenate encoded gaze and text</text>
-<text x="984" y="501" class="body" text-anchor="start">Text-only comparator uses an MLP</text>
-</g>
-<g id="evidence-panel-4">
-<rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/>
-<text x="1484" y="294" class="panel" text-anchor="middle">CHECKPOINT SELECTION</text>
-<g data-diagram="flow" aria-label="Methodological schematic">
-<rect x="1326" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1373.3333333333333" y="384" class="chart" text-anchor="middle">Train</text>
-<path d="M1423.6666666666667 379H1433.6666666666667" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1436.6666666666667" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1484" y="384" class="chart" text-anchor="middle">Val F1</text>
-<path d="M1534.3333333333335 379H1544.3333333333335" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="1547.3333333333333" y="365" width="94.66666666666667" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1594.6666666666665" y="384" class="chart" text-anchor="middle">Best</text>
-</g>
-<text x="1322" y="480" class="body" text-anchor="start">Maximum Validation Macro F1</text>
-<text x="1322" y="501" class="body" text-anchor="start">No Test-informed checkpoint choice</text>
-</g>
+<g id="evidence-panel-1"><rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/><text x="454" y="294" class="panel" text-anchor="middle">CNN AND GRU ENCODERS</text><g id="evidence-content-1" transform="translate(306 319)"><text x="0" y="12" class="body" text-anchor="start">Two alternative gaze encoders (schematic)</text><text x="0" y="32" class="qual" text-anchor="start">CNN</text><rect x="0" y="40" width="85" height="41" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="42.5" y="57.5" class="body" text-anchor="middle">Conv k=5</text><text x="42.5" y="71.5" class="body" text-anchor="middle">4 to 32</text><path d="M88 60L102 60" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M102 60L96 57L96 63Z" fill="#245E9D"/><rect x="106" y="40" width="85" height="41" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148.5" y="57.5" class="body" text-anchor="middle">Conv k=3</text><text x="148.5" y="71.5" class="body" text-anchor="middle">32 to 32</text><path d="M194 60L207 60" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M207 60L201 57L201 63Z" fill="#245E9D"/><rect x="211" y="40" width="85" height="41" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="253.5" y="57.5" class="body" text-anchor="middle">Masked</text><text x="253.5" y="71.5" class="body" text-anchor="middle">mean</text><text x="0" y="99" class="chart" text-anchor="start">ReLU; mask applied after every layer</text><text x="0" y="121" class="qual" text-anchor="start">GRU</text><rect x="0" y="129" width="85" height="39" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="42.5" y="145.5" class="body" text-anchor="middle">256 × 4</text><text x="42.5" y="159.5" class="body" text-anchor="middle">input</text><path d="M88 149L102 149" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M102 149L96 146L96 152Z" fill="#245E9D"/><rect x="106" y="129" width="85" height="39" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148.5" y="145.5" class="body" text-anchor="middle">GRU</text><text x="148.5" y="159.5" class="body" text-anchor="middle">hidden 32</text><path d="M194 149L207 149" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M207 149L201 146L201 152Z" fill="#245E9D"/><rect x="211" y="129" width="85" height="39" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="253.5" y="145.5" class="body" text-anchor="middle">Masked</text><text x="253.5" y="159.5" class="body" text-anchor="middle">mean</text><text x="0" y="193" class="qual" text-anchor="start">Both produce one 32-unit representation</text></g></g>
+<g id="evidence-panel-2"><rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/><text x="792" y="294" class="panel" text-anchor="middle">TRANSFORMER ENCODER</text><g id="evidence-content-2" transform="translate(644 319)"><text x="0" y="12" class="body" text-anchor="start">Transformer gaze encoder (schematic)</text><rect x="0" y="30" width="138" height="45" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="69" y="49.5" class="body" text-anchor="middle">Projection 4 to 32</text><text x="69" y="63.5" class="body" text-anchor="middle">+ learned position</text><path d="M141 52L155 52" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M155 52L149 49L149 55Z" fill="#245E9D"/><rect x="159" y="30" width="137" height="45" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="227.5" y="49.5" class="body" text-anchor="middle">Encoder ×2</text><text x="227.5" y="63.5" class="body" text-anchor="middle">4 attention heads</text><path d="M227 75L227 94" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M227 94L230 88L224 88Z" fill="#245E9D"/><rect x="159" y="98" width="137" height="39" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="227.5" y="114.5" class="body" text-anchor="middle">Valid-position</text><text x="227.5" y="128.5" class="body" text-anchor="middle">mean pooling</text><path d="M156 117L140 117" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M140 117L146 120L146 114Z" fill="#245E9D"/><rect x="0" y="98" width="137" height="39" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="68.5" y="114.5" class="body" text-anchor="middle">32-unit gaze</text><text x="68.5" y="128.5" class="body" text-anchor="middle">representation</text><text x="0" y="158" class="body" text-anchor="start">Feed-forward width 64; dropout 0.1</text><text x="0" y="177" class="body" text-anchor="start">Key-padding mask excludes invalid positions</text><text x="0" y="193" class="qual" text-anchor="start">26,529 parameters, gaze-only model</text></g></g>
+<g id="evidence-panel-3"><rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/><text x="1130" y="294" class="panel" text-anchor="middle">GAZE–TEXT FUSION</text><g id="evidence-content-3" transform="translate(982 319)"><text x="0" y="12" class="body" text-anchor="start">Gaze, text and combined heads</text><rect x="0" y="29" width="138" height="39" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="69" y="45.5" class="body" text-anchor="middle">Encoded gaze</text><text x="69" y="59.5" class="body" text-anchor="middle">32 units</text><rect x="158" y="29" width="138" height="39" rx="4" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="227" y="45.5" class="body" text-anchor="middle">Static text</text><text x="227" y="59.5" class="body" text-anchor="middle">4 scaled features</text><path d="M69 68L125 84" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M125 84L120.0550196978472 79.46710138969327L118.40669293046292 85.2362450755382Z" fill="#245E9D"/><path d="M227 68L171 84" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M171 84L177.59330706953708 85.23624507553819L175.9449803021528 79.46710138969325Z" fill="#245E9D"/><rect x="64" y="88" width="168" height="27" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="105.5" class="body" text-anchor="middle">Concat: 36 units</text><path d="M148 115L148 129" fill="none" stroke="#245E9D" stroke-width="1.8" stroke-linecap="round"/><path d="M148 129L151 123L145 123Z" fill="#245E9D"/><rect x="52" y="133" width="192" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="149" class="body" text-anchor="middle">Linear 36 to 32; ReLU</text><text x="148" y="163" class="body" text-anchor="middle">Dropout 0.1; linear 32 to 1</text><text x="0" y="193" class="qual" text-anchor="start">Text-only head: 4 to 32 to 1</text></g></g>
+<g id="evidence-panel-4"><rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/><text x="1484" y="294" class="panel" text-anchor="middle">VALIDATION LEARNING CURVES</text><g id="evidence-content-4" transform="translate(1320 319)"><text x="0" y="12" class="body" text-anchor="start">Leading neural Validation histories</text><circle cx="4" cy="27" r="4" fill="#236CDE"/><text x="13" y="31" class="chart" text-anchor="start">A: GRU gaze</text><circle cx="154" cy="27" r="4" fill="#E87929"/><text x="163" y="31" class="chart" text-anchor="start">B: Transformer fusion</text><path d="M31 130L318 130" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="26" y="134" class="chart" text-anchor="end">0.4</text><path d="M31 87.5L318 87.5" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="26" y="91.5" class="chart" text-anchor="end">0.5</text><path d="M31 45.000000000000014L318 45.000000000000014" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="26" y="49.000000000000014" class="chart" text-anchor="end">0.6</text><path d="M31 45L31 130" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><path d="M31 130L318 130" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><text x="31" y="145" class="chart" text-anchor="middle">1</text><text x="113" y="145" class="chart" text-anchor="middle">5</text><text x="215.5" y="145" class="chart" text-anchor="middle">10</text><text x="318" y="145" class="chart" text-anchor="middle">15</text><polyline points="31,108.94214373872592 51.5,90.66166646491004 72,90.44736487737549 92.5,87.74425287356324 113,88.77922651198278 133.5,90.78237809282825 154,83.89120667522468 174.5,81.94962686567165 195,78.48292597565853 215.5,76.84930574372036 236,84.33853961199179 256.5,78.03410123469988 277,78.93446935532367" fill="none" stroke="#236CDE" stroke-width="2"/><circle cx="31" cy="108.94214373872592" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="51.5" cy="90.66166646491004" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="72" cy="90.44736487737549" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="92.5" cy="87.74425287356324" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="113" cy="88.77922651198278" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="133.5" cy="90.78237809282825" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="154" cy="83.89120667522468" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="174.5" cy="81.94962686567165" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="195" cy="78.48292597565853" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="215.5" cy="76.84930574372036" r="4" fill="#FFFFFF" stroke="#236CDE" stroke-width="1.4"/><circle cx="236" cy="84.33853961199179" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="256.5" cy="78.03410123469988" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><circle cx="277" cy="78.93446935532367" r="2.2" fill="#236CDE" stroke="#236CDE" stroke-width="1.4"/><polyline points="31,73.21974445912335 51.5,72.55171833342824 72,68.05200843477712 92.5,75.1970046842554 113,75.53523766879141 133.5,77.86492481799277" fill="none" stroke="#E87929" stroke-width="2"/><circle cx="31" cy="73.21974445912335" r="2.2" fill="#E87929" stroke="#E87929" stroke-width="1.4"/><circle cx="51.5" cy="72.55171833342824" r="2.2" fill="#E87929" stroke="#E87929" stroke-width="1.4"/><circle cx="72" cy="68.05200843477712" r="4" fill="#FFFFFF" stroke="#E87929" stroke-width="1.4"/><circle cx="92.5" cy="75.1970046842554" r="2.2" fill="#E87929" stroke="#E87929" stroke-width="1.4"/><circle cx="113" cy="75.53523766879141" r="2.2" fill="#E87929" stroke="#E87929" stroke-width="1.4"/><circle cx="133.5" cy="77.86492481799277" r="2.2" fill="#E87929" stroke="#E87929" stroke-width="1.4"/><text x="164" y="159" class="chart" text-anchor="middle">Epoch; rings mark selected checkpoints</text><text x="0" y="176" class="body" text-anchor="start">A: 0.5251 (epoch 10); B: 0.5458 (epoch 3)</text><text x="0" y="193" class="qual" text-anchor="start">Both below the classical Validation leaders</text></g></g>
 <rect x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
 <circle cx="324" cy="552" r="8" fill="#245E9D"/>
-<text x="342" y="556" class="note" text-anchor="start">Predictors are restricted to information available during ordinary paragraph reading; diagrams show methods, not measured results.</text>
+<text x="342" y="556" class="note" text-anchor="start">First 256 valid fixations; Train-only scaling and explicit masks. Seven neural candidates per protocol; 14 fits and 133 recorded epochs.</text>
 </g>
 <g id="band-3-workflow">
 <rect x="24" y="588" width="1652" height="174" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -145,7 +75,7 @@
 <rect x="38" y="613" width="208" height="132" rx="15" fill="#173453" stroke="#173453" stroke-width="1.5"/>
 <text x="142" y="636" class="terminal-id" text-anchor="middle">INPUT</text>
 <text x="142" y="662" class="terminal-title" text-anchor="middle">Fixation sequences</text>
-<text x="142" y="690" class="terminal-body" text-anchor="middle">Source-linked inputs</text>
+<text x="142" y="690" class="terminal-body" text-anchor="middle">256 × 4 per trial</text>
 </g>
 <g id="workflow-node-1">
 <rect x="274" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
@@ -157,31 +87,31 @@
 <rect x="510" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="614" y="636" class="node-id" text-anchor="middle">02</text>
 <text x="614" y="662" class="node-title" text-anchor="middle">Scale</text>
-<text x="614" y="690" class="node-body" text-anchor="middle">Valid Training positions</text>
+<text x="614" y="690" class="node-body" text-anchor="middle">Train-only transformations</text>
 </g>
 <g id="workflow-node-3">
 <rect x="746" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="850" y="636" class="node-id" text-anchor="middle">03</text>
 <text x="850" y="662" class="node-title" text-anchor="middle">Encode / fuse</text>
-<text x="850" y="690" class="node-body" text-anchor="middle">Seven neural candidates</text>
+<text x="850" y="690" class="node-body" text-anchor="middle">7 candidates / protocol</text>
 </g>
 <g id="workflow-node-4">
 <rect x="982" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1086" y="636" class="node-id" text-anchor="middle">04</text>
 <text x="1086" y="662" class="node-title" text-anchor="middle">Fit and select</text>
-<text x="1086" y="690" class="node-body" text-anchor="middle">Validation checkpoint</text>
+<text x="1086" y="690" class="node-body" text-anchor="middle">14 fits; 133 epochs</text>
 </g>
 <g id="workflow-node-5">
 <rect x="1218" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1322" y="636" class="node-id" text-anchor="middle">05</text>
 <text x="1322" y="662" class="node-title" text-anchor="middle">Predict</text>
-<text x="1322" y="690" class="node-body" text-anchor="middle">Held-out score tables</text>
+<text x="1322" y="690" class="node-body" text-anchor="middle">No Test checkpoint tuning</text>
 </g>
 <g id="workflow-node-6">
 <rect x="1454" y="613" width="208" height="132" rx="15" fill="#176363" stroke="#176363" stroke-width="1.5"/>
 <text x="1558" y="636" class="terminal-id" text-anchor="middle">OUTPUT</text>
 <text x="1558" y="662" class="terminal-title" text-anchor="middle">Neural scores</text>
-<text x="1558" y="690" class="terminal-body" text-anchor="middle">Current study artefacts</text>
+<text x="1558" y="690" class="terminal-body" text-anchor="middle">58,954 saved scores</text>
 </g>
 <g id="connectors">
 <path d="M252 679H266" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>

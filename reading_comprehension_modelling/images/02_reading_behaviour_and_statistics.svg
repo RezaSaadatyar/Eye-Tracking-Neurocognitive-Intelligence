@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">02 | Reading Behaviour and Statistical Analysis</title><desc id="desc">Trial-level features | Ordered fixation sequences | Exploratory crossed effects. Methodological schematics, not empirical results.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="816" viewBox="0 0 1700 816" role="img" aria-labelledby="title desc"><title id="title">02 | Reading Behaviour and Statistical Analysis</title><desc id="desc">Ordered fixation representation and the 14 pre-answer scalar predictors. Recorded participant-balanced Training behaviour and approximate posterior log-odds intervals from ten separate exploratory crossed participant and paragraph fits. Not causal or confirmatory.</desc><defs><marker id="arr" markerUnits="userSpaceOnUse" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#245E9D"/></marker></defs><style>text{font-family:DejaVu Sans,Arial,sans-serif}.title{font-size:23px;font-weight:700;fill:#173453}.sub{font-size:15px;fill:#54738A}.source{font-size:11.5px;font-weight:700;fill:#53738A}.context{font-size:15px;font-weight:700;fill:#173453}.context-body{font-size:13.5px;fill:#506C7E}.section{font-size:13.2px;font-weight:700;fill:#FFFFFF}.focus{font-size:16.5px;font-weight:700;fill:#173453}.focus-body{font-size:13.1px;fill:#506C7E}.qual{font-size:11.5px;font-weight:700;fill:#506C7E}.panel{font-size:13.5px;font-weight:700;fill:#FFFFFF}.body{font-size:12.1px;fill:#506C7E}.chart{font-size:11.8px;fill:#506C7E}.note{font-size:12.1px;font-weight:700;fill:#173453}.node-id{font-size:12.5px;font-weight:700;fill:#506C7E}.node-title{font-size:15px;font-weight:700;fill:#173453}.node-body{font-size:12.1px;fill:#506C7E}.terminal-id{font-size:12.5px;font-weight:700;fill:#DBF2EF}.terminal-title{font-size:15px;font-weight:700;fill:#FFFFFF}.terminal-body{font-size:12.1px;fill:#DBF2EF}.footer{font-size:13.3px;fill:#54738A}</style>
 <rect x="0" y="0" width="1700" height="816" rx="20" fill="#F4F9FD" stroke="none" stroke-width="1.5"/>
 <g id="band-0-header">
 <text x="30" y="38" class="title" text-anchor="start">02 | Reading Behaviour and Statistical Analysis</text>
-<text x="30" y="67" class="sub" text-anchor="start">Trial-level features | Ordered fixation sequences | Exploratory crossed effects</text>
+<text x="30" y="67" class="sub" text-anchor="start">9,718 feature rows | 256-position fixation sequences | 5,831 Training trials for associations</text>
 </g>
 <g id="band-1-context">
 <rect x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -61,83 +61,13 @@
 <text x="54" y="469" class="focus-body" text-anchor="start">Participant-disjoint roles</text>
 <text x="54" y="508" class="qual" text-anchor="start">Pre-answer information</text>
 </g>
-<g id="evidence-panel-1">
-<rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/>
-<text x="454" y="294" class="panel" text-anchor="middle">ORDERED FIXATIONS</text>
-<g data-diagram="sequence" aria-label="Methodological schematic">
-<rect x="310" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="335.8" y="369" class="chart" text-anchor="middle">F1</text>
-<rect x="368.6" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="394.40000000000003" y="369" class="chart" text-anchor="middle">F2</text>
-<rect x="427.2" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="453" y="369" class="chart" text-anchor="middle">F3</text>
-<rect x="485.8" y="350" width="51.6" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="511.6" y="369" class="chart" text-anchor="middle">F4</text>
-<rect x="544.4" y="350" width="51.6" height="29" rx="5" fill="#F4F9FD" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="570.1999999999999" y="369" class="chart" text-anchor="middle">Pad</text>
-<text x="454" y="407" class="chart" text-anchor="middle">Valid mask: 1  1  1  1  0</text>
-</g>
-<text x="308" y="480" class="body" text-anchor="start">Duration, x, y and area index</text>
-<text x="308" y="501" class="body" text-anchor="start">First 256 positions; explicit mask</text>
-</g>
-<g id="evidence-panel-2">
-<rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/>
-<text x="792" y="294" class="panel" text-anchor="middle">GAZE SUMMARIES</text>
-<g data-diagram="scan" aria-label="Methodological schematic">
-<path d="M655 340H929" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<path d="M655 360H929" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<path d="M655 380H929" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<path d="M655 400H929" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<path d="M670 340L726 340L801 340L692 360L760 360L914 380L715 380" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<circle cx="670" cy="340" r="4" fill="#245E9D"/>
-<circle cx="726" cy="340" r="4" fill="#245E9D"/>
-<circle cx="801" cy="340" r="4" fill="#245E9D"/>
-<circle cx="692" cy="360" r="4" fill="#245E9D"/>
-<circle cx="760" cy="360" r="4" fill="#245E9D"/>
-<circle cx="914" cy="380" r="4" fill="#245E9D"/>
-<circle cx="715" cy="380" r="4" fill="#245E9D"/>
-<text x="792" y="425" class="chart" text-anchor="middle">Schematic scanpath</text>
-</g>
-<text x="646" y="480" class="body" text-anchor="start">Timing, dispersion and path length</text>
-<text x="646" y="501" class="body" text-anchor="start">Word coverage and backward steps</text>
-</g>
-<g id="evidence-panel-3">
-<rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/>
-<text x="1130" y="294" class="panel" text-anchor="middle">TEXT REPRESENTATION</text>
-<g data-diagram="text" aria-label="Methodological schematic">
-<rect x="1000" y="332" width="260" height="6" rx="2" fill="#B6CFDE" stroke="none" stroke-width="1.5"/>
-<rect x="1000" y="347" width="220" height="6" rx="2" fill="#B6CFDE" stroke="none" stroke-width="1.5"/>
-<rect x="1000" y="362" width="260" height="6" rx="2" fill="#B6CFDE" stroke="none" stroke-width="1.5"/>
-<rect x="1000" y="377" width="220" height="6" rx="2" fill="#B6CFDE" stroke="none" stroke-width="1.5"/>
-<path d="M1130 395V410" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<text x="1130" y="425" class="chart" text-anchor="middle">Whole-text features</text>
-</g>
-<text x="984" y="480" class="body" text-anchor="start">Length, punctuation and difficulty</text>
-<text x="984" y="501" class="body" text-anchor="start">Frequency / surprisal: descriptive</text>
-</g>
-<g id="evidence-panel-4">
-<rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
-<path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/>
-<text x="1484" y="294" class="panel" text-anchor="middle">CROSSED EFFECTS</text>
-<g data-diagram="join" aria-label="Methodological schematic">
-<rect x="1328" y="331" width="148" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1402" y="350" class="chart" text-anchor="middle">Participant</text>
-<rect x="1492" y="331" width="148" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1566" y="350" class="chart" text-anchor="middle">Paragraph</text>
-<path d="M1402 360V376H1484V390" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M1566 360V376H1484" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-<rect x="1424" y="392" width="120" height="29" rx="5" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1.5"/>
-<text x="1484" y="411" class="chart" text-anchor="middle">Logit</text>
-</g>
-<text x="1322" y="480" class="body" text-anchor="start">Standardised gaze and difficulty</text>
-<text x="1322" y="501" class="body" text-anchor="start">Approximate posterior intervals</text>
-</g>
+<g id="evidence-panel-1"><rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M292 284 Q292 272 304 272 H604 Q616 272 616 284 V305 H292 Z" fill="#174B70"/><text x="454" y="294" class="panel" text-anchor="middle">ORDERED FIXATIONS</text><g id="evidence-content-1" transform="translate(306 319)"><text x="0" y="12" class="body" text-anchor="start">Ordered valid fixations (schematic)</text><rect x="0" y="28" width="55" height="30" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="27.5" y="47" class="body" text-anchor="middle">F1</text><text x="27.5" y="77" class="chart" text-anchor="middle">1</text><rect x="60" y="28" width="55" height="30" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="87.5" y="47" class="body" text-anchor="middle">F2</text><text x="87.5" y="77" class="chart" text-anchor="middle">1</text><rect x="120" y="28" width="55" height="30" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="147.5" y="47" class="body" text-anchor="middle">F3</text><text x="147.5" y="77" class="chart" text-anchor="middle">1</text><rect x="180" y="28" width="55" height="30" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="207.5" y="47" class="body" text-anchor="middle">F4</text><text x="207.5" y="77" class="chart" text-anchor="middle">1</text><rect x="240" y="28" width="55" height="30" rx="4" fill="#F7FAFD" stroke="#B6CFDE" stroke-width="1"/><text x="267.5" y="47" class="body" text-anchor="middle">Pad</text><text x="267.5" y="77" class="chart" text-anchor="middle">0</text><text x="0" y="94" class="body" text-anchor="start">Mask: 1 = valid; 0 = padding</text><text x="0" y="117" class="body" text-anchor="start">Duration, x, y, interest-area index</text><text x="0" y="141" class="body" text-anchor="start">First 256 valid fixations; source order</text><text x="0" y="162" class="body" text-anchor="start">Sequence array: 9,718 × 256 × 4</text><text x="0" y="193" class="qual" text-anchor="start">193 truncated sequences (1.99%)</text></g></g>
+<g id="evidence-panel-2"><rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M630 284 Q630 272 642 272 H942 Q954 272 954 284 V305 H630 Z" fill="#174B70"/><text x="792" y="294" class="panel" text-anchor="middle">PRE-ANSWER FEATURES</text><g id="evidence-content-2" transform="translate(644 319)"><text x="0" y="12" class="body" text-anchor="start">10 gaze and 4 static text predictors</text><rect x="0" y="26" width="296" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="42" class="body" text-anchor="middle">Gaze timing (4)</text><text x="148" y="56" class="body" text-anchor="middle">Count, total, mean, SD duration</text><rect x="0" y="71" width="296" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="87" class="body" text-anchor="middle">Gaze spatial / word behaviour (6)</text><text x="148" y="101" class="body" text-anchor="middle">x/y SD, path, backward, coverage, dwell</text><rect x="0" y="116" width="296" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="132" class="body" text-anchor="middle">Whole-paragraph text (4)</text><text x="148" y="146" class="body" text-anchor="middle">Word count, mean chars, punctuation, level</text><text x="0" y="175" class="body" text-anchor="start">Frequency / surprisal: descriptive only</text><text x="0" y="193" class="qual" text-anchor="start">All predictors available before answering</text></g></g>
+<g id="evidence-panel-3"><rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M968 284 Q968 272 980 272 H1280 Q1292 272 1292 284 V305 H968 Z" fill="#174B70"/><text x="1130" y="294" class="panel" text-anchor="middle">READING BEHAVIOUR</text><g id="evidence-content-3" transform="translate(982 319)"><text x="0" y="12" class="body" text-anchor="start">A Train: participant-balanced means</text><circle cx="149" cy="28" r="4" fill="#E87929"/><text x="158" y="32" class="chart" text-anchor="start">Incorrect</text><circle cx="240" cy="28" r="4" fill="#236CDE"/><text x="249" y="32" class="chart" text-anchor="start">Correct</text><text x="0" y="49" class="chart" text-anchor="start">Fixation count</text><text x="212" y="49" class="chart" text-anchor="end">117.7</text><text x="296" y="49" class="chart" text-anchor="end">115.1</text><rect x="148" y="55" width="59.25925925925925" height="5" rx="1" fill="#E87929" stroke="none" stroke-width="1"/><rect x="232" y="55" width="57.95342044047059" height="5" rx="1" fill="#236CDE" stroke="none" stroke-width="1"/><text x="0" y="82" class="chart" text-anchor="start">Total duration (s)</text><text x="212" y="82" class="chart" text-anchor="end">22.7</text><text x="296" y="82" class="chart" text-anchor="end">22.2</text><rect x="148" y="88" width="59.25925925925925" height="5" rx="1" fill="#E87929" stroke="none" stroke-width="1"/><rect x="232" y="88" width="57.95476301351623" height="5" rx="1" fill="#236CDE" stroke="none" stroke-width="1"/><text x="0" y="115" class="chart" text-anchor="start">Mean fixation (ms)</text><text x="212" y="115" class="chart" text-anchor="end">189.9</text><text x="296" y="115" class="chart" text-anchor="end">189.7</text><rect x="148" y="121" width="59.25925925925925" height="5" rx="1" fill="#E87929" stroke="none" stroke-width="1"/><rect x="232" y="121" width="59.19232040708705" height="5" rx="1" fill="#236CDE" stroke="none" stroke-width="1"/><text x="0" y="148" class="chart" text-anchor="start">Backward word rate (%)</text><text x="212" y="148" class="chart" text-anchor="end">24.1</text><text x="296" y="148" class="chart" text-anchor="end">24.3</text><rect x="148" y="154" width="58.567727903558804" height="5" rx="1" fill="#E87929" stroke="none" stroke-width="1"/><rect x="232" y="154" width="59.25925925925925" height="5" rx="1" fill="#236CDE" stroke="none" stroke-width="1"/><text x="0" y="193" class="qual" text-anchor="start">108 people; bars scaled within each row</text></g></g>
+<g id="evidence-panel-4"><rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/><path d="M1306 284 Q1306 272 1318 272 H1650 Q1662 272 1662 284 V305 H1306 Z" fill="#174B70"/><text x="1484" y="294" class="panel" text-anchor="middle">EXPLORATORY ASSOCIATIONS</text><g id="evidence-content-4" transform="translate(1320 319)"><text x="0" y="12" class="body" text-anchor="start">Log odds per SD; approximate 95% intervals</text><path d="M126.14285714285714 21L126.14285714285714 166" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="126.14285714285714" y="180" class="chart" text-anchor="middle">-0.15</text><path d="M201.85714285714283 21L201.85714285714283 166" fill="none" stroke="#66879D" stroke-width="1.5" stroke-linecap="round"/><text x="201.85714285714283" y="180" class="chart" text-anchor="middle">0.00</text><path d="M277.57142857142856 21L277.57142857142856 166" fill="none" stroke="#D9E6EF" stroke-width="1" stroke-linecap="round"/><text x="277.57142857142856" y="180" class="chart" text-anchor="middle">0.15</text><text x="0" y="33" class="chart" text-anchor="start">Fixation count</text><path d="M208.36333025318982 29L279.14864656943826 29" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="243.75598841131404" cy="29" r="3" fill="#236CDE"/><text x="0" y="47.4" class="chart" text-anchor="start">Total duration</text><path d="M211.9461832490348 43.4L284.3019218366273 43.4" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="248.12405254283107" cy="43.4" r="3" fill="#236CDE"/><text x="0" y="61.8" class="chart" text-anchor="start">Mean duration</text><path d="M187.21821408551557 57.8L256.0548965906961 57.8" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="221.63655533810578" cy="57.8" r="3" fill="#236CDE"/><text x="0" y="76.2" class="chart" text-anchor="start">Duration SD</text><path d="M145.21832121813088 72.2L208.0633737751717 72.2" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="176.64084749665128" cy="72.2" r="3" fill="#236CDE"/><text x="0" y="90.6" class="chart" text-anchor="start">x-position SD</text><path d="M128.62734282426882 86.6L198.08666266387323 86.6" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="163.35700274407102" cy="86.6" r="3" fill="#236CDE"/><text x="0" y="105" class="chart" text-anchor="start">y-position SD</text><path d="M158.01204680222472 101L227.56444440091724 101" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="192.78824560157096" cy="101" r="3" fill="#236CDE"/><text x="0" y="119.4" class="chart" text-anchor="start">Path length</text><path d="M215.48179261179445 115.4L286.13469355834593 115.4" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="250.8082430850702" cy="115.4" r="3" fill="#236CDE"/><text x="0" y="133.8" class="chart" text-anchor="start">Backward rate</text><path d="M236.1553398970487 129.8L305.62597224843 129.8" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="270.8906560727394" cy="129.8" r="3" fill="#236CDE"/><text x="0" y="148.2" class="chart" text-anchor="start">Visited fraction</text><path d="M229.37068358914303 144.2L298.07216722871215 144.2" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="263.72142540892764" cy="144.2" r="3" fill="#236CDE"/><text x="0" y="162.6" class="chart" text-anchor="start">Word dwell</text><path d="M208.5590180400573 158.6L280.71668549754975 158.6" fill="none" stroke="#236CDE" stroke-width="1.7" stroke-linecap="round"/><circle cx="244.63785176880353" cy="158.6" r="3" fill="#236CDE"/><text x="0" y="196" class="qual" text-anchor="start">A Train: 5,831 trials, 108 people, 162 paragraphs</text></g></g>
 <rect x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
 <circle cx="324" cy="552" r="8" fill="#245E9D"/>
-<text x="342" y="556" class="note" text-anchor="start">Predictors are restricted to information available during ordinary paragraph reading; diagrams show methods, not measured results.</text>
+<text x="342" y="556" class="note" text-anchor="start">Protocol A Training only: participant-balanced descriptive means and separate difficulty-adjusted crossed-effects fits. Intervals are exploratory.</text>
 </g>
 <g id="band-3-workflow">
 <rect x="24" y="588" width="1652" height="174" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="1.5"/>
@@ -145,7 +75,7 @@
 <rect x="38" y="613" width="208" height="132" rx="15" fill="#173453" stroke="#173453" stroke-width="1.5"/>
 <text x="142" y="636" class="terminal-id" text-anchor="middle">INPUT</text>
 <text x="142" y="662" class="terminal-title" text-anchor="middle">Matched trials</text>
-<text x="142" y="690" class="terminal-body" text-anchor="middle">Source-linked inputs</text>
+<text x="142" y="690" class="terminal-body" text-anchor="middle">9,718 eligible trials</text>
 </g>
 <g id="workflow-node-1">
 <rect x="274" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
@@ -157,31 +87,31 @@
 <rect x="510" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="614" y="636" class="node-id" text-anchor="middle">02</text>
 <text x="614" y="662" class="node-title" text-anchor="middle">Extract features</text>
-<text x="614" y="690" class="node-body" text-anchor="middle">Gaze and text</text>
+<text x="614" y="690" class="node-body" text-anchor="middle">10 gaze; 4 text features</text>
 </g>
 <g id="workflow-node-3">
 <rect x="746" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="850" y="636" class="node-id" text-anchor="middle">03</text>
 <text x="850" y="662" class="node-title" text-anchor="middle">Align arrays</text>
-<text x="850" y="690" class="node-body" text-anchor="middle">Sequence and mask</text>
+<text x="850" y="690" class="node-body" text-anchor="middle">256 × 4 per trial</text>
 </g>
 <g id="workflow-node-4">
 <rect x="982" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1086" y="636" class="node-id" text-anchor="middle">04</text>
 <text x="1086" y="662" class="node-title" text-anchor="middle">Describe</text>
-<text x="1086" y="690" class="node-body" text-anchor="middle">Training means</text>
+<text x="1086" y="690" class="node-body" text-anchor="middle">108 Train people (A)</text>
 </g>
 <g id="workflow-node-5">
 <rect x="1218" y="613" width="208" height="132" rx="15" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/>
 <text x="1322" y="636" class="node-id" text-anchor="middle">05</text>
 <text x="1322" y="662" class="node-title" text-anchor="middle">Estimate effects</text>
-<text x="1322" y="690" class="node-body" text-anchor="middle">Crossed intercepts</text>
+<text x="1322" y="690" class="node-body" text-anchor="middle">10 converged VB fits</text>
 </g>
 <g id="workflow-node-6">
 <rect x="1454" y="613" width="208" height="132" rx="15" fill="#176363" stroke="#176363" stroke-width="1.5"/>
 <text x="1558" y="636" class="terminal-id" text-anchor="middle">OUTPUT</text>
 <text x="1558" y="662" class="terminal-title" text-anchor="middle">Features and arrays</text>
-<text x="1558" y="690" class="terminal-body" text-anchor="middle">Current study artefacts</text>
+<text x="1558" y="690" class="terminal-body" text-anchor="middle">Features; local arrays</text>
 </g>
 <g id="connectors">
 <path d="M252 679H266" stroke="#245E9D" stroke-width="1.8" fill="none" stroke-linecap="round" marker-end="url(#arr)"/>
