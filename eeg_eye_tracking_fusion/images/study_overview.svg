@@ -38,10 +38,10 @@
   <g id="band-1-context">
     <rect id="context-container" x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="2"/>
     <g id="source-schematic" data-slot="replace-for-actual-data-source">
-      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">Z U C O   2.0</text>
+      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">ZUCO 2.0</text>
       <text id="text-004" x="153" y="157" class="source-label" data-container="context-container">128-channel EEG</text>
       <text id="text-005" x="153" y="182" class="source-label" data-container="context-container">EyeLink left eye</text>
-      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text>
+      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text><text x="153" y="228" class="chart-label">Schematic acquisition</text>
     </g>
     <g id="context-module-1">
       <text id="text-007" x="358" y="115" class="context-heading" data-container="context-container">SOURCE DATA</text>
@@ -78,54 +78,38 @@
       <text id="text-025" x="54" y="389" class="focus-body" data-container="focus-card">Does EEG add value</text>
       <text id="text-026" x="54" y="416" class="focus-body" data-container="focus-card">beyond eye features?</text>
       <text id="text-027" x="54" y="443" class="focus-body" data-container="focus-card">Use matched windows</text>
-      <text id="text-028" x="54" y="470" class="focus-body" data-container="focus-card">Avoid text/task confounds</text>
+      <text id="text-028" x="54" y="470" class="focus-body" data-container="focus-card">Text/task confounding possible</text>
       <text id="text-029" x="54" y="508" class="qualification" data-container="focus-card">Fusion gain is a hypothesis</text>
     </g>
     <g id="evidence-panel-1">
       <rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-1" d="M303 272 H605 Q616 272 616 283 V305 H292 V283 Q292 272 303 272 Z" fill="#174B70"/>
-      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">PAIRED SOURCE</text>
-      <g id="evidence-content-1" data-slot="scientific-content">
-        <text id="text-031" x="454.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-1">36 source NR/TSR runs</text>
-        <text id="text-032" x="454.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-1">630 paired feature windows</text>
-        <text id="text-033" x="454.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-1">Clock drift unverified</text>
-      </g>
+      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">PAIRED SOURCE COHORT</text>
+      <g id="evidence-content-1" data-slot="scientific-content" transform="translate(306 319)"><text x="0" y="12" class="card-body" text-anchor="start">One Run 1 per task and participant</text><rect x="82" y="24" width="132" height="35" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="45.5" class="card-body" text-anchor="middle">18 people</text><path d="M116 59L75 80" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M75 80L81.70788779856896 79.93487487574205L78.97263257973502 74.59461468659006Z" fill="#245E9D"/><path d="M180 59L221 80" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M221 80L217.027367420265 74.59461468659006L214.29211220143102 79.93487487574205Z" fill="#245E9D"/><rect x="8" y="84" width="134" height="45" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="75" y="103.5" class="card-body" text-anchor="middle">Normal Reading</text><text x="75" y="117.5" class="card-body" text-anchor="middle">18 NR runs</text><rect x="154" y="84" width="134" height="45" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="221" y="103.5" class="card-body" text-anchor="middle">Task-specific reading</text><text x="221" y="117.5" class="card-body" text-anchor="middle">18 TSR runs</text><text x="148" y="151" class="card-body" text-anchor="middle">36 original recordings</text><text x="148" y="171" class="card-body" text-anchor="middle">36 complete source packages</text><text x="0" y="190" class="qualification" text-anchor="start">Source-task labels, not cognitive states</text></g>
     </g>
     <g id="evidence-panel-2">
       <rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-2" d="M641 272 H943 Q954 272 954 283 V305 H630 V283 Q630 272 641 272 Z" fill="#174B70"/>
-      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">SIGNAL PREPARATION</text>
-      <g id="evidence-content-2" data-slot="scientific-content">
-        <text id="text-035" x="792.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-2">EEG features on 16 channels</text>
-        <text id="text-036" x="792.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-2">Six two-second bins per window</text>
-        <text id="text-037" x="792.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-2">No feature exclusions</text>
-      </g>
+      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">PARTICIPANT-WINDOW SUPPORT</text>
+      <g id="evidence-content-2" data-slot="scientific-content" transform="translate(644 319)"><text x="0" y="12" class="card-body" text-anchor="start">Eligible windows by role and task</text><circle cx="4" cy="27" r="4" fill="#236CDE"/><text x="13" y="31" class="chart-label" text-anchor="start">NR</text><circle cx="74" cy="27" r="4" fill="#E87929"/><text x="83" y="31" class="chart-label" text-anchor="start">TSR</text><text x="0" y="58" class="chart-label" text-anchor="start">Train</text><rect x="72" y="49" width="185" height="13" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="72" y="49" width="100.22911051212938" height="13" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="172.22911051212938" y="49" width="84.77088948787062" height="13" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="296" y="59" class="chart-label" text-anchor="end">371</text><text x="72" y="76" class="chart-label" text-anchor="start">201 NR / 170 TSR; 11 people</text><text x="0" y="99" class="chart-label" text-anchor="start">Validation</text><rect x="72" y="90" width="49.366576819407" height="13" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="72" y="90" width="29.919137466307276" height="13" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="101.91913746630728" y="90" width="19.44743935309973" height="13" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="296" y="100" class="chart-label" text-anchor="end">99</text><text x="72" y="117" class="chart-label" text-anchor="start">60 NR / 39 TSR; 3 people</text><text x="0" y="140" class="chart-label" text-anchor="start">Test</text><rect x="72" y="131" width="79.7843665768194" height="13" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="72" y="131" width="39.8921832884097" height="13" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="111.8921832884097" y="131" width="39.8921832884097" height="13" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="296" y="141" class="chart-label" text-anchor="end">160</text><text x="72" y="158" class="chart-label" text-anchor="start">80 NR / 80 TSR; 4 people</text><text x="0" y="190" class="qualification" text-anchor="start">630 total: 341 NR, 289 TSR</text></g>
     </g>
     <g id="evidence-panel-3">
       <rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-3" d="M979 272 H1281 Q1292 272 1292 283 V305 H968 V283 Q968 272 979 272 Z" fill="#174B70"/>
-      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">CURRENT MODEL EVIDENCE</text>
-      <g id="evidence-content-3" data-slot="scientific-content">
-        <text id="text-039" x="1130.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-3">7 classical + 3 GRUs</text>
-        <text id="text-040" x="1130.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-3">990 matched predictions</text>
-        <text id="text-041" x="1130.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-3">99 Validation windows</text>
-      </g>
+      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">MODEL FAMILIES</text>
+      <g id="evidence-content-3" data-slot="scientific-content" transform="translate(982 319)"><text x="0" y="12" class="card-body" text-anchor="start">Ten predefined model candidates</text><rect x="0" y="28" width="142" height="43" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="71" y="46.5" class="card-body" text-anchor="middle">Class prior</text><text x="71" y="60.5" class="card-body" text-anchor="middle">No-signal reference</text><rect x="154" y="28" width="142" height="43" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="225" y="46.5" class="card-body" text-anchor="middle">4 unimodal</text><text x="225" y="60.5" class="card-body" text-anchor="middle">Logistic / forest</text><rect x="0" y="82" width="142" height="43" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="71" y="100.5" class="card-body" text-anchor="middle">2 simple fusion</text><text x="71" y="114.5" class="card-body" text-anchor="middle">Early / late</text><rect x="154" y="82" width="142" height="43" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="225" y="100.5" class="card-body" text-anchor="middle">3 temporal</text><text x="225" y="114.5" class="card-body" text-anchor="middle">EEG / gaze / gated</text><text x="0" y="151" class="card-body" text-anchor="start">Shared participant groups and window IDs</text><text x="0" y="172" class="card-body" text-anchor="start">Rank on Validation, then freeze selection</text><text x="0" y="190" class="qualification" text-anchor="start">Fusion gain is a hypothesis, not a result</text></g>
     </g>
     <g id="evidence-panel-4">
       <rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-4" d="M1317 272 H1651 Q1662 272 1662 283 V305 H1306 V283 Q1306 272 1317 272 Z" fill="#174B70"/>
-      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">SAVED PRIMARY CHOICE</text>
-      <g id="evidence-content-4" data-slot="scientific-content">
-        <text id="text-043" x="1484.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-4">Gaze forest selected</text>
-        <text id="text-044" x="1484.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-4">Macro F1 = 0.6244</text>
-        <text id="text-045" x="1484.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-4">Test F1 = 0.4997</text>
-      </g>
+      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">OBSERVED MODEL COMPARISON</text>
+      <g id="evidence-content-4" data-slot="scientific-content" transform="translate(1320 319)"><text x="0" y="12" class="card-body" text-anchor="start">Primary vs fusion: observed Macro F1</text><circle cx="4" cy="25" r="4" fill="#236CDE"/><text x="13" y="29" class="chart-label" text-anchor="start">Validation</text><circle cx="119" cy="25" r="4" fill="#E87929"/><text x="128" y="29" class="chart-label" text-anchor="start">Test</text><text x="0" y="52" class="chart-label" text-anchor="start">Gaze forest</text><rect x="112" y="43" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="43" width="108.01951219512195" height="8" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="112" y="55" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="55" width="86.44305464121132" height="8" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="328" y="50" class="chart-label" text-anchor="end">0.6244</text><text x="328" y="63" class="chart-label" text-anchor="end">0.4997</text><text x="0" y="89" class="chart-label" text-anchor="start">Gated GRU</text><rect x="112" y="80" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="80" width="105.65419615773509" height="8" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="112" y="92" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="92" width="89.21082621082621" height="8" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="328" y="87" class="chart-label" text-anchor="end">0.6107</text><text x="328" y="100" class="chart-label" text-anchor="end">0.5157</text><text x="0" y="126" class="chart-label" text-anchor="start">Late fusion</text><rect x="112" y="117" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="117" width="97.63164108618653" height="8" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="112" y="129" width="173" height="8" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="112" y="129" width="90.02345265385293" height="8" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="328" y="124" class="chart-label" text-anchor="end">0.5643</text><text x="328" y="137" class="chart-label" text-anchor="end">0.5204</text><text x="0" y="167" class="card-body" text-anchor="start">Selection: gaze forest, before Test</text><text x="0" y="193" class="qualification" text-anchor="start">Test ranking is secondary; no re-selection</text></g>
     </g>
     <g id="optional-scientific-note" data-optional="true">
-      <rect id="note-strip" x="301" y="540" width="1064" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
+      <rect id="note-strip" x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
       <circle cx="324" cy="552" r="9" fill="#23749A"/>
       <text id="text-046" x="324" y="556" class="info-mark" text-anchor="middle">i</text>
-      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">Frozen gaze forest chosen on 3 Validation people; 4-person Test F1 = 0.4997.</text>
+      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">Gaze forest was frozen on three-person Validation (F1 0.6244); four-person Test F1 0.4997. No established fusion advantage.</text>
     </g>
   </g>
   <g id="band-3-workflow">
@@ -182,7 +166,7 @@
       <text id="text-074" x="1322" y="662" class="workflow-heading" text-anchor="middle" data-container="workflow-node-5">Temporal Done</text>
       <text id="text-075" x="1322" y="684" class="workflow-body" text-anchor="middle" data-container="workflow-node-5">3 compact GRUs scored</text>
       <text id="text-076" x="1322" y="704" class="workflow-body" text-anchor="middle" data-container="workflow-node-5">Gated GRU F1 0.6107</text>
-      <text id="text-077" x="1322" y="724" class="workflow-body" text-anchor="middle" data-container="workflow-node-5">160 Test rows scored</text>
+      <text id="text-077" x="1322" y="724" class="workflow-body" text-anchor="middle" data-container="workflow-node-5">Test reserved for stage 06</text>
     </g>
     <path id="workflow-connector-5" d="M1432 679 H1446" fill="none" stroke="#245E9D" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr)"/>
     <g id="workflow-output">

@@ -1,8 +1,8 @@
 # EEG–Eye-Tracking Multimodal Research | ZuCo 2.0
 
-![Six-stage EEG–eye-tracking workflow with frozen model selection and held-out Test evaluation](images/study_overview.svg)
+![ZuCo paired source cohort, participant-window support, ten model families and observed Validation and Test comparisons](images/study_overview.svg)
 
-*Figure 1. The six-stage ZuCo 2.0 study, from 36 source runs through paired features, model comparison and independent final Test. Gaze Random Forest was selected by Validation before it was scored on the four-person Test.*
+*Figure 1. The six-stage ZuCo 2.0 study: paired source recordings, participant-disjoint window support, fixed model families and observed Validation and Test Macro F1. Gaze Random Forest was selected before the four-person Test; the secondary fusion comparisons do not change that choice. Acquisition and model structures are schematic.*
 
 **Aim:** Compare EEG-only, gaze-only and EEG–gaze fusion models for the original **Normal Reading (NR)** versus **Task-Specific Reading (TSR)** labels using participant-disjoint data. The six notebooks executed on **18 people, 36 source runs and 630 paired windows**. Ten predefined candidates were ranked on three-person Validation; **Gaze Random Forest** was frozen at Validation Macro F1 **0.6244** and then scored on four independent Test participants, achieving **Macro F1 0.4997** and **Accuracy 0.5250**.
 
@@ -42,7 +42,7 @@ The six notebooks form **one** multimodal experiment, not six separate studies. 
 | [05 — Temporal and Advanced Fusion](code/notebooks/05_temporal_and_advanced_fusion.ipynb) | Three GRUs, **297 Validation predictions**; Gated Fusion GRU leads this family (Macro F1 **0.6107**) | Nine `05_*` files: three checkpoints, Train scaling, histories, predictions, metrics and curves |
 | [06 — EEG–Eye-Tracking Model Selection](code/notebooks/06_robustness_and_final_evaluation.ipynb) | **990 Validation and 1,600 Test predictions**; frozen Gaze Random Forest selection, four-person Test Macro F1 **0.4997**, person-level metrics and clustered uncertainty | **Nine** `06_*` files: four development and five final Test outputs |
 
-One editable [study-wide workflow](images/study_overview.svg) appears above. Each notebook also has its **own** stage-specific scientific illustration in [`images/`](images/), retained beside the relevant notebook content rather than repeatedly embedded in this README.
+Each notebook has its own editable stage-specific scientific figure: [01 — source and participant protocol](images/01_zuco_source_audit_and_protocol.svg), [02 — alignment and window quality](images/02_eeg_gaze_alignment_and_quality.svg), [03 — paired features](images/03_preprocessing_features_and_neurophysiology.svg), [04 — classical models and fusion](images/04_unimodal_baselines_and_classical_fusion.svg), [05 — temporal GRUs and learning curves](images/05_temporal_and_advanced_fusion.svg), and [06 — final evaluation and uncertainty](images/06_robustness_and_final_evaluation.svg). Scientific diagrams represent the implemented methods; quantitative charts use recorded outputs. The [study overview](images/study_overview.svg) is embedded above.
 
 ## 3. Main Results
 

@@ -38,15 +38,15 @@
   <g id="band-1-context">
     <rect id="context-container" x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="2"/>
     <g id="source-schematic" data-slot="replace-for-actual-data-source">
-      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">Z U C O   2.0</text>
+      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">ZUCO 2.0</text>
       <text id="text-004" x="153" y="157" class="source-label" data-container="context-container">128-channel EEG</text>
       <text id="text-005" x="153" y="182" class="source-label" data-container="context-container">EyeLink left eye</text>
-      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text>
+      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text><text x="153" y="228" class="chart-label">Schematic acquisition</text>
     </g>
     <g id="context-module-1">
       <text id="text-007" x="358" y="115" class="context-heading" data-container="context-container">EEG INPUT</text>
       <text id="text-008" x="358" y="148" class="context-body" data-container="context-container">16 native channels</text>
-      <text id="text-009" x="358" y="174" class="context-body" data-container="context-container">Centring + 1–40 Hz</text>
+      <text id="text-009" x="358" y="174" class="context-body" data-container="context-container">Average ref. + 1–40 Hz</text>
       <text id="text-010" x="358" y="200" class="context-body" data-container="context-container">EEG spectral summaries</text>
     </g>
     <g id="context-module-2">
@@ -84,62 +84,32 @@
     <g id="evidence-panel-1">
       <rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-1" d="M303 272 H605 Q616 272 616 283 V305 H292 V283 Q292 272 303 272 Z" fill="#174B70"/>
-      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">EEG SPECTRUM</text>
-      <g id="evidence-content-1" data-slot="scientific-content">
-        <text id="text-031" x="454.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-1">Theta: 4–8 Hz</text>
-        <text id="text-032" x="454.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-1">Alpha: 8–13 Hz</text>
-        <text id="text-033" x="454.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-1">Beta: 13–30 Hz; RMS</text>
-      </g>
+      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">EEG FEATURE EXTRACTION</text>
+      <g id="evidence-content-1" data-slot="scientific-content" transform="translate(306 319)"><text x="0" y="12" class="card-body" text-anchor="start">128 native channels; 16 selected</text><rect x="0" y="26" width="137" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="68.5" y="42" class="card-body" text-anchor="middle">Average reference</text><text x="68.5" y="56" class="card-body" text-anchor="middle">across 16 channels</text><path d="M142 45L154 45" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M154 45L148 42L148 48Z" fill="#245E9D"/><rect x="159" y="26" width="137" height="38" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="227.5" y="42" class="card-body" text-anchor="middle">Butterworth 1–40 Hz</text><text x="227.5" y="56" class="card-body" text-anchor="middle">zero-phase filter</text><text x="0" y="84" class="card-body" text-anchor="start">Welch PSD; integrated log bandpower</text><rect x="15" y="98" width="39" height="24" rx="2" fill="#236CDE" stroke="none" stroke-width="1"/><rect x="55" y="98" width="49" height="24" rx="2" fill="#E87929" stroke="none" stroke-width="1"/><rect x="105" y="98" width="169" height="24" rx="2" fill="#168C5B" stroke="none" stroke-width="1"/><text x="15" y="137" class="chart-label" text-anchor="middle">4</text><text x="55" y="137" class="chart-label" text-anchor="middle">8</text><text x="105" y="137" class="chart-label" text-anchor="middle">13</text><text x="275" y="137" class="chart-label" text-anchor="middle">30</text><circle cx="4" cy="153" r="4" fill="#236CDE"/><text x="13" y="157" class="chart-label" text-anchor="start">Theta</text><circle cx="93" cy="153" r="4" fill="#E87929"/><text x="102" y="157" class="chart-label" text-anchor="start">Alpha</text><circle cx="180" cy="153" r="4" fill="#168C5B"/><text x="189" y="157" class="chart-label" text-anchor="start">Beta</text><text x="0" y="176" class="card-body" text-anchor="start">Plus EEG RMS amplitude (µV)</text><text x="0" y="193" class="qualification" text-anchor="start">Frequency ranges, not a measured PSD</text></g>
     </g>
     <g id="evidence-panel-2">
       <rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-2" d="M641 272 H943 Q954 272 954 283 V305 H630 V283 Q630 272 641 272 Z" fill="#174B70"/>
-      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">EYE-MOVEMENT SUMMARY</text>
-      <g id="evidence-content-2" data-slot="scientific-content">
-        <text id="text-035" x="792.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-2">Median gaze speed</text>
-        <text id="text-036" x="792.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-2">Pupil + fixation occupancy</text>
-        <text id="text-037" x="792.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-2">Finite x/y fraction</text>
-      </g>
+      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">GAZE FEATURE EXTRACTION</text>
+      <g id="evidence-content-2" data-slot="scientific-content" transform="translate(644 319)"><text x="0" y="12" class="card-body" text-anchor="start">Four bin-level EyeLink features</text><rect x="0" y="23" width="296" height="35" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><text x="8" y="37" class="qualification" text-anchor="start">Finite x/y</text><text x="8" y="52" class="chart-label" text-anchor="start">Fraction of available coordinates</text><rect x="0" y="62" width="296" height="35" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/><text x="8" y="76" class="qualification" text-anchor="start">Median speed</text><text x="8" y="91" class="chart-label" text-anchor="start">Consecutive valid x/y (px/s)</text><rect x="0" y="101" width="296" height="35" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><text x="8" y="115" class="qualification" text-anchor="start">Pupil median</text><text x="8" y="130" class="chart-label" text-anchor="start">Finite pupil measurements</text><rect x="0" y="140" width="296" height="35" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/><text x="8" y="154" class="qualification" text-anchor="start">Fixation fraction</text><text x="8" y="169" class="chart-label" text-anchor="start">Annotated fixation time / bin</text><text x="0" y="190" class="qualification" text-anchor="start">Pupil units retained; no calibration claim</text></g>
     </g>
     <g id="evidence-panel-3">
       <rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-3" d="M979 272 H1281 Q1292 272 1292 283 V305 H968 V283 Q968 272 979 272 Z" fill="#174B70"/>
-      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">TEMPORAL ARRAYS</text>
-      <g id="evidence-content-3" data-slot="scientific-content">
-        <g id="stage03-six-bin-sequence" role="img" aria-label="Six consecutive two-second feature bins covering one twelve-second window">
-          <rect x="992" y="330" width="40" height="26" rx="4" fill="#236CDE"/>
-          <rect x="1039" y="330" width="40" height="26" rx="4" fill="#245E9D"/>
-          <rect x="1086" y="330" width="40" height="26" rx="4" fill="#236CDE"/>
-          <rect x="1133" y="330" width="40" height="26" rx="4" fill="#245E9D"/>
-          <rect x="1180" y="330" width="40" height="26" rx="4" fill="#236CDE"/>
-          <rect x="1227" y="330" width="40" height="26" rx="4" fill="#245E9D"/>
-          <text x="1012" y="347" class="terminal-id" text-anchor="middle">1</text>
-          <text x="1059" y="347" class="terminal-id" text-anchor="middle">2</text>
-          <text x="1106" y="347" class="terminal-id" text-anchor="middle">3</text>
-          <text x="1153" y="347" class="terminal-id" text-anchor="middle">4</text>
-          <text x="1200" y="347" class="terminal-id" text-anchor="middle">5</text>
-          <text x="1247" y="347" class="terminal-id" text-anchor="middle">6</text>
-        </g>
-        <text id="text-039" x="1130.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-3">EEG: 630 × 6 × 4</text>
-        <text id="text-040" x="1130.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-3">Gaze: 630 × 6 × 4</text>
-        <text id="text-041" x="1130.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-3">Six consecutive 2-s bins</text>
-      </g>
+      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">PAIRED TEMPORAL BINS</text>
+      <g id="evidence-content-3" data-slot="scientific-content" transform="translate(982 319)"><text x="0" y="12" class="card-body" text-anchor="start">12-second interval; six ordered bins</text><text x="0" y="55" class="card-body" text-anchor="start">EEG</text><rect x="52" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="70" y="55" class="chart-label" text-anchor="middle">1</text><rect x="92" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="110" y="55" class="chart-label" text-anchor="middle">2</text><rect x="132" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="150" y="55" class="chart-label" text-anchor="middle">3</text><rect x="172" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="190" y="55" class="chart-label" text-anchor="middle">4</text><rect x="212" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="230" y="55" class="chart-label" text-anchor="middle">5</text><rect x="252" y="35" width="36" height="32" rx="2" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="270" y="55" class="chart-label" text-anchor="middle">6</text><text x="0" y="101" class="card-body" text-anchor="start">Gaze</text><rect x="52" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="70" y="101" class="chart-label" text-anchor="middle">1</text><rect x="92" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="110" y="101" class="chart-label" text-anchor="middle">2</text><rect x="132" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="150" y="101" class="chart-label" text-anchor="middle">3</text><rect x="172" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="190" y="101" class="chart-label" text-anchor="middle">4</text><rect x="212" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="230" y="101" class="chart-label" text-anchor="middle">5</text><rect x="252" y="81" width="36" height="32" rx="2" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="270" y="101" class="chart-label" text-anchor="middle">6</text><text x="0" y="134" class="card-body" text-anchor="start">Each cell summarises four features</text><text x="0" y="154" class="card-body" text-anchor="start">EEG and gaze: 630 × 6 × 4 each</text><text x="0" y="174" class="card-body" text-anchor="start">Bin means produce 8 features per window</text><text x="0" y="193" class="qualification" text-anchor="start">Same window ID for both modalities</text></g>
     </g>
     <g id="evidence-panel-4">
       <rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-4" d="M1317 272 H1651 Q1662 272 1662 283 V305 H1306 V283 Q1306 272 1317 272 Z" fill="#174B70"/>
-      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">QUALITY DIAGNOSTIC</text>
-      <g id="evidence-content-4" data-slot="scientific-content">
-        <text id="text-043" x="1484.0" y="388" class="card-body" text-anchor="middle" data-container="evidence-card-4">All 630 pairs complete</text>
-        <text id="text-044" x="1484.0" y="416" class="card-body" text-anchor="middle" data-container="evidence-card-4">Valid fraction = 1.000</text>
-        <text id="text-045" x="1484.0" y="444" class="card-body" text-anchor="middle" data-container="evidence-card-4">Raw fixation EEG: exploratory</text>
-      </g>
+      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">FEATURE QUALITY</text>
+      <g id="evidence-content-4" data-slot="scientific-content" transform="translate(1320 319)"><text x="0" y="12" class="card-body" text-anchor="start">Recorded feature completeness</text><rect x="0" y="29" width="156" height="50" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="78" y="51" class="card-body" text-anchor="middle">630 / 630</text><text x="78" y="65" class="card-body" text-anchor="middle">paired windows</text><rect x="170" y="29" width="158" height="50" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="249" y="51" class="card-body" text-anchor="middle">0</text><text x="249" y="65" class="card-body" text-anchor="middle">non-finite means</text><text x="0" y="103" class="card-body" text-anchor="start">Finite-coordinate fraction: all 1.000</text><rect x="0" y="112" width="328" height="14" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="0" y="112" width="328" height="14" rx="4" fill="#176363" stroke="none" stroke-width="1"/><text x="0" y="144" class="card-body" text-anchor="start">One constant gaze feature on Train</text><text x="0" y="164" class="card-body" text-anchor="start">Fixation-locked raw EEG: exploratory</text><text x="0" y="190" class="qualification" text-anchor="start">Exploratory trace, not a validated FRP</text></g>
     </g>
     <g id="optional-scientific-note" data-optional="true">
-      <rect id="note-strip" x="301" y="540" width="1064" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
+      <rect id="note-strip" x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
       <circle cx="324" cy="552" r="9" fill="#23749A"/>
       <text id="text-046" x="324" y="556" class="info-mark" text-anchor="middle">i</text>
-      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">Gaze availability is constant in this cohort; a raw fixation-locked trace is not a validated FRP.</text>
+      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">EEG and gaze summaries are paired by window; coordinate availability is constant, and raw fixation-locked EEG is exploratory.</text>
     </g>
   </g>
   <g id="band-3-workflow">

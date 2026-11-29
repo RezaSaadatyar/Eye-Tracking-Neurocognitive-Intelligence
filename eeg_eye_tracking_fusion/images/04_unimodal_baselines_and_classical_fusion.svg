@@ -38,10 +38,10 @@
   <g id="band-1-context">
     <rect id="context-container" x="24" y="84" width="1652" height="160" rx="16" fill="#EAF3FA" stroke="#C7D9E6" stroke-width="2"/>
     <g id="source-schematic" data-slot="replace-for-actual-data-source">
-      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">Z U C O   2.0</text>
+      <g id="paired-signal-icon"><rect x="44" y="123" width="92" height="94" rx="10" fill="#FFFFFF" stroke="#B8CFDE" stroke-width="1.5"/><path d="M52 155 L62 155 L68 137 L75 177 L83 151 L90 151 L96 145 L103 160 L111 153 L128 153" fill="none" stroke="#174B70" stroke-width="2.2" stroke-linejoin="round"/><path d="M52 195 Q62 184 72 191 T93 190 T128 191" fill="none" stroke="#176363" stroke-width="2.6" stroke-linecap="round"/></g><text id="text-003" x="153" y="110" class="source-heading" data-container="context-container">ZUCO 2.0</text>
       <text id="text-004" x="153" y="157" class="source-label" data-container="context-container">128-channel EEG</text>
       <text id="text-005" x="153" y="182" class="source-label" data-container="context-container">EyeLink left eye</text>
-      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text>
+      <text id="text-006" x="153" y="207" class="source-label" data-container="context-container">NR and TSR runs</text><text x="153" y="228" class="chart-label">Schematic acquisition</text>
     </g>
     <g id="context-module-1">
       <text id="text-007" x="358" y="115" class="context-heading" data-container="context-container">FEATURE SET</text>
@@ -84,65 +84,32 @@
     <g id="evidence-panel-1">
       <rect id="evidence-card-1" x="292" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-1" d="M303 272 H605 Q616 272 616 283 V305 H292 V283 Q292 272 303 272 Z" fill="#174B70"/>
-      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">GAZE-ONLY MODELS</text>
-      <g id="evidence-content-1" data-slot="scientific-content">
-<text x="316" y="342" class="card-body">Logistic · F1</text>
-        <rect x="316" y="351" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="316" y="351" width="115" height="10" rx="3" fill="#236CDE"/>
-        <text x="533" y="360" class="chart-label">0.5472</text>
-        <text x="316" y="415" class="card-body">Random forest · F1</text>
-        <rect x="316" y="424" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="316" y="424" width="131" height="10" rx="3" fill="#236CDE"/>
-        <text x="533" y="433" class="chart-label">0.6244</text>
-      </g>
+      <text id="text-030" x="454.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-1">UNIMODAL BASELINES</text>
+      <g id="evidence-content-1" data-slot="scientific-content" transform="translate(306 319)"><text x="0" y="12" class="card-body" text-anchor="start">Four features per modality</text><rect x="0" y="27" width="126" height="36" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="63" y="49" class="card-body" text-anchor="middle">EEG only (4)</text><rect x="170" y="27" width="126" height="36" rx="4" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="233" y="49" class="card-body" text-anchor="middle">Gaze only (4)</text><path d="M63 63L63 82" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M63 82L66 76L60 76Z" fill="#245E9D"/><path d="M233 63L233 82" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M233 82L236 76L230 76Z" fill="#245E9D"/><rect x="0" y="85" width="126" height="47" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="63" y="105.5" class="card-body" text-anchor="middle">Logistic</text><text x="63" y="119.5" class="card-body" text-anchor="middle">or forest</text><rect x="170" y="85" width="126" height="47" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="233" y="105.5" class="card-body" text-anchor="middle">Logistic</text><text x="233" y="119.5" class="card-body" text-anchor="middle">or forest</text><text x="0" y="151" class="card-body" text-anchor="start">Train median imputation; scale logistic</text><text x="0" y="170" class="card-body" text-anchor="start">Forest: 150 trees; min leaf 3</text><text x="0" y="190" class="qualification" text-anchor="start">Prior predicts without signal features</text></g>
     </g>
     <g id="evidence-panel-2">
       <rect id="evidence-card-2" x="630" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-2" d="M641 272 H943 Q954 272 954 283 V305 H630 V283 Q630 272 641 272 Z" fill="#174B70"/>
-      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">EEG-ONLY MODELS</text>
-      <g id="evidence-content-2" data-slot="scientific-content">
-<text x="654" y="342" class="card-body">Random forest · F1</text>
-        <rect x="654" y="351" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="654" y="351" width="108" height="10" rx="3" fill="#E87929"/>
-        <text x="871" y="360" class="chart-label">0.5139</text>
-        <text x="654" y="415" class="card-body">Logistic · F1</text>
-        <rect x="654" y="424" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="654" y="424" width="95" height="10" rx="3" fill="#E87929"/>
-        <text x="871" y="433" class="chart-label">0.4545</text>
-      </g>
+      <text id="text-034" x="792.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-2">EARLY FUSION</text>
+      <g id="evidence-content-2" data-slot="scientific-content" transform="translate(644 319)"><text x="0" y="12" class="card-body" text-anchor="start">Feature-level fusion (schematic)</text><rect x="0" y="27" width="130" height="33" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="65" y="47.5" class="card-body" text-anchor="middle">4 EEG means</text><rect x="166" y="27" width="130" height="33" rx="4" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="231" y="47.5" class="card-body" text-anchor="middle">4 gaze means</text><path d="M65 60L130 80" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M130 80L125.14758349418086 75.368147880809L123.38306840115574 81.10282193314072Z" fill="#245E9D"/><path d="M231 60L166 80" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M166 80L172.61693159884427 81.10282193314072L170.85241650581915 75.368147880809Z" fill="#245E9D"/><rect x="73" y="84" width="150" height="35" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="105.5" class="card-body" text-anchor="middle">Concatenate 8</text><path d="M148 119L148 133" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M148 133L151 127L145 127Z" fill="#245E9D"/><rect x="65" y="136" width="166" height="34" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="157" class="card-body" text-anchor="middle">Logistic regression</text><text x="0" y="190" class="qualification" text-anchor="start">Validation Macro F1: 0.4518</text></g>
     </g>
     <g id="evidence-panel-3">
       <rect id="evidence-card-3" x="968" y="272" width="324" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-3" d="M979 272 H1281 Q1292 272 1292 283 V305 H968 V283 Q968 272 979 272 Z" fill="#174B70"/>
-      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">MULTIMODAL FUSION</text>
-      <g id="evidence-content-3" data-slot="scientific-content">
-<text x="992" y="342" class="card-body">Late (equal) · F1</text>
-        <rect x="992" y="351" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="992" y="351" width="119" height="10" rx="3" fill="#168C5B"/>
-        <text x="1209" y="360" class="chart-label">0.5643</text>
-        <text x="992" y="415" class="card-body">Early · F1</text>
-        <rect x="992" y="424" width="210" height="10" rx="3" fill="#E8F0F6"/>
-        <rect x="992" y="424" width="95" height="10" rx="3" fill="#168C5B"/>
-        <text x="1209" y="433" class="chart-label">0.4518</text>
-      </g>
+      <text id="text-038" x="1130.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-3">LATE EQUAL FUSION</text>
+      <g id="evidence-content-3" data-slot="scientific-content" transform="translate(982 319)"><text x="0" y="12" class="card-body" text-anchor="start">Probability-level fusion (schematic)</text><rect x="0" y="27" width="137" height="40" rx="4" fill="#D9E7F1" stroke="#B6CFDE" stroke-width="1"/><text x="68.5" y="44" class="card-body" text-anchor="middle">EEG logistic</text><text x="68.5" y="58" class="card-body" text-anchor="middle">NR / TSR probs</text><rect x="159" y="27" width="137" height="40" rx="4" fill="#FBEDE2" stroke="#B6CFDE" stroke-width="1"/><text x="227.5" y="44" class="card-body" text-anchor="middle">Gaze logistic</text><text x="227.5" y="58" class="card-body" text-anchor="middle">NR / TSR probs</text><path d="M68 67L131 88" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M131 88L126.25658350974743 83.25658350974743L124.3592169136464 88.94868329805053Z" fill="#245E9D"/><path d="M228 67L165 88" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M165 88L171.64078308635362 88.94868329805053L169.74341649025257 83.25658350974743Z" fill="#245E9D"/><rect x="54" y="91" width="188" height="37" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="113.5" class="card-body" text-anchor="middle">Equal mean: 0.5 each</text><path d="M148 128L148 141" fill="none" stroke="#245E9D" stroke-width="1.7" stroke-linecap="round"/><path d="M148 141L151 135L145 135Z" fill="#245E9D"/><rect x="73" y="145" width="150" height="29" rx="4" fill="#EAF3FA" stroke="#B6CFDE" stroke-width="1"/><text x="148" y="163.5" class="card-body" text-anchor="middle">Argmax class</text><text x="0" y="190" class="qualification" text-anchor="start">Validation Macro F1: 0.5643</text></g>
     </g>
     <g id="evidence-panel-4">
       <rect id="evidence-card-4" x="1306" y="272" width="356" height="254" rx="12" fill="#FFFFFF" stroke="#B6CFDE" stroke-width="1.5"/>
       <path id="evidence-header-4" d="M1317 272 H1651 Q1662 272 1662 283 V305 H1306 V283 Q1306 272 1317 272 Z" fill="#174B70"/>
-      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">VALIDATION SUPPORT</text>
-      <g id="evidence-content-4" data-slot="scientific-content">
-<text x="1484" y="343" class="card-body" text-anchor="middle">Seven models · 693 prediction rows</text>
-        <text x="1484" y="375" class="card-body" text-anchor="middle">99 windows / model</text>
-        <text x="1484" y="407" class="card-body" text-anchor="middle">60 NR / 39 TSR</text>
-        <text x="1484" y="439" class="card-body" text-anchor="middle">Three held-out people</text>
-        <text x="1484" y="471" class="card-body" text-anchor="middle">160 Test windows reserved</text>
-      </g>
+      <text id="text-042" x="1484.0" y="294" class="card-heading" text-anchor="middle" data-container="evidence-card-4">VALIDATION COMPARISON</text>
+      <g id="evidence-content-4" data-slot="scientific-content" transform="translate(1320 319)"><text x="0" y="12" class="card-body" text-anchor="start">Observed Validation Macro F1 (0–1)</text><text x="0" y="33" class="chart-label" text-anchor="start">Gaze forest</text><rect x="113" y="23" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="23" width="106.14634146341463" height="12" rx="4" fill="#176363" stroke="none" stroke-width="1"/><text x="328" y="33" class="chart-label" text-anchor="end">0.624</text><text x="0" y="56" class="chart-label" text-anchor="start">Late fusion</text><rect x="113" y="46" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="46" width="95.93860684769776" height="12" rx="4" fill="#168C5B" stroke="none" stroke-width="1"/><text x="328" y="56" class="chart-label" text-anchor="end">0.564</text><text x="0" y="79" class="chart-label" text-anchor="start">Gaze logistic</text><rect x="113" y="69" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="69" width="93.01989150090415" height="12" rx="4" fill="#E87929" stroke="none" stroke-width="1"/><text x="328" y="79" class="chart-label" text-anchor="end">0.547</text><text x="0" y="102" class="chart-label" text-anchor="start">EEG forest</text><rect x="113" y="92" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="92" width="87.36497545008183" height="12" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><text x="328" y="102" class="chart-label" text-anchor="end">0.514</text><text x="0" y="125" class="chart-label" text-anchor="start">EEG logistic</text><rect x="113" y="115" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="115" width="77.26326530612245" height="12" rx="4" fill="#236CDE" stroke="none" stroke-width="1"/><text x="328" y="125" class="chart-label" text-anchor="end">0.454</text><text x="0" y="148" class="chart-label" text-anchor="start">Early fusion</text><rect x="113" y="138" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="138" width="76.80680885972107" height="12" rx="4" fill="#168C5B" stroke="none" stroke-width="1"/><text x="328" y="148" class="chart-label" text-anchor="end">0.452</text><text x="0" y="171" class="chart-label" text-anchor="start">Class prior</text><rect x="113" y="161" width="170" height="12" rx="4" fill="#EAF3FA" stroke="none" stroke-width="1"/><rect x="113" y="161" width="64.15094339622642" height="12" rx="4" fill="#64748B" stroke="none" stroke-width="1"/><text x="328" y="171" class="chart-label" text-anchor="end">0.377</text><text x="0" y="193" class="qualification" text-anchor="start">99 windows; 3 people; gaze forest leads</text></g>
     </g>
     <g id="optional-scientific-note" data-optional="true">
-      <rect id="note-strip" x="301" y="540" width="1064" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
+      <rect id="note-strip" x="301" y="540" width="1361" height="25" rx="12" fill="#E0F2EC" stroke="#D3EAE2" stroke-width="1.5"/>
       <circle cx="324" cy="552" r="9" fill="#23749A"/>
       <text id="text-046" x="324" y="556" class="info-mark" text-anchor="middle">i</text>
-      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">Gaze forest Macro F1 across Validation people ranges from 0.3478 to 0.7654.</text>
+      <text id="text-047" x="342" y="556" class="scientific-note" data-container="note-strip">Gaze forest leads seven classical candidates on three Validation people; neither early nor late fusion exceeds it.</text>
     </g>
   </g>
   <g id="band-3-workflow">
