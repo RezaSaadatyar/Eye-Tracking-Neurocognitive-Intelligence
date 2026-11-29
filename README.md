@@ -30,16 +30,16 @@ A Python research programme exploring gaze signals, eye-movement modelling, EEG�
 
 ```text
 Eye-Tracking-Neurocognitive-Intelligence/
-├── README.md
 ├── data/                         # Dataset access and selected GazeBase recordings
-├── python_modules/core/          # Shared notebook utilities
-├── requirements.txt              # Foundations and eye-movement modelling
 ├── eye_tracking_foundations/
 ├── eye_movement_modelling/
 ├── eeg_eye_tracking_fusion/
 ├── vision_based_gaze_estimation/
 ├── reading_comprehension_modelling/
+├── python_modules/core/          # Shared notebook utilities
 ├── tests/                        # Automated software tests for data handling and evaluation code
+├── README.md
+├── requirements.txt              # Foundations and eye-movement modelling
 └── LICENSE
 ```
 
