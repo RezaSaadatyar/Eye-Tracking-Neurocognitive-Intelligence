@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="324" viewBox="0 0 906 324" role="img" aria-labelledby="title desc">
+<title id="title">From gaze samples to record quality</title>
+<desc id="desc">Sample eligibility: Original CSV n, x, y, val → Check source flag val = 0 → Require finite x and y at the same sample → Mark usable samples sample_valid. Record audit: Original timestamps in milliseconds → Inspect time steps and gaps → Count usable rows within each record → Valid fraction usable / total</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="906" height="324" fill="#fff"/>
+<rect x="12" y="10" width="882" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="453.0" y="43" text-anchor="middle">From gaze samples to record quality</text>
+<text class="heading" x="453.0" y="86" text-anchor="middle">Sample eligibility</text>
+<rect x="31" y="102" width="194" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="128.0" y="129" text-anchor="middle">Original CSV</text>
+<text x="128.0" y="150" text-anchor="middle">n, x, y, val</text>
+<path d="M225 134H247" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="247" y="102" width="180" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="337.0" y="129" text-anchor="middle">Check source flag</text>
+<text x="337.0" y="150" text-anchor="middle">val = 0</text>
+<path d="M427 134H449" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="449" y="102" width="203" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="550.5" y="129" text-anchor="middle">Require finite x and y</text>
+<text x="550.5" y="150" text-anchor="middle">at the same sample</text>
+<path d="M652 134H674" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="674" y="102" width="201" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="774.5" y="129" text-anchor="middle">Mark usable samples</text>
+<text x="774.5" y="150" text-anchor="middle">sample_valid</text>
+<path d="M31 176H875" stroke="#D3D7D9"/>
+<text class="heading" x="453.0" y="214" text-anchor="middle">Record audit</text>
+<rect x="31" y="230" width="194" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="128.0" y="257" text-anchor="middle">Original timestamps</text>
+<text x="128.0" y="278" text-anchor="middle">in milliseconds</text>
+<path d="M225 262H247" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="247" y="230" width="180" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="337.0" y="257" text-anchor="middle">Inspect time steps</text>
+<text x="337.0" y="278" text-anchor="middle">and gaps</text>
+<path d="M427 262H449" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="449" y="230" width="203" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="550.5" y="257" text-anchor="middle">Count usable rows</text>
+<text x="550.5" y="278" text-anchor="middle">within each record</text>
+<path d="M652 262H674" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="674" y="230" width="201" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="774.5" y="257" text-anchor="middle">Valid fraction</text>
+<text x="774.5" y="278" text-anchor="middle">usable / total</text>
+</svg>

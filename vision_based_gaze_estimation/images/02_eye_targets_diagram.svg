@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="899" height="324" viewBox="0 0 899 324" role="img" aria-labelledby="title desc">
+<title id="title">Keeping images and direction targets aligned</title>
+<desc id="desc">Image path: Normalised MATLAB file → Read left-eye crop → Keep source row ID → Indexed eye image. Target path: Same source row → Read gaze angles or vector → Convert to 3D unit direction → Matched target</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="899" height="324" fill="#fff"/>
+<rect x="12" y="10" width="875" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="449.5" y="43" text-anchor="middle">Keeping images and direction targets aligned</text>
+<text class="heading" x="449.5" y="86" text-anchor="middle">Image path</text>
+<rect x="31" y="102" width="222" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="142.0" y="140" text-anchor="middle">Normalised MATLAB file</text>
+<path d="M253 134H275" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="275" y="102" width="178" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="364.0" y="140" text-anchor="middle">Read left-eye crop</text>
+<path d="M453 134H475" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="475" y="102" width="186" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="568.0" y="140" text-anchor="middle">Keep source row ID</text>
+<path d="M661 134H683" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="683" y="102" width="185" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="775.5" y="140" text-anchor="middle">Indexed eye image</text>
+<path d="M31 176H868" stroke="#D3D7D9"/>
+<text class="heading" x="449.5" y="214" text-anchor="middle">Target path</text>
+<rect x="31" y="230" width="222" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="142.0" y="268" text-anchor="middle">Same source row</text>
+<path d="M253 262H275" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="275" y="230" width="178" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="364.0" y="257" text-anchor="middle">Read gaze angles</text>
+<text x="364.0" y="278" text-anchor="middle">or vector</text>
+<path d="M453 262H475" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="475" y="230" width="186" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="568.0" y="257" text-anchor="middle">Convert to 3D</text>
+<text x="568.0" y="278" text-anchor="middle">unit direction</text>
+<path d="M661 262H683" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="683" y="230" width="185" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="775.5" y="268" text-anchor="middle">Matched target</text>
+</svg>

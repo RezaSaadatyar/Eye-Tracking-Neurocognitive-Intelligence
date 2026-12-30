@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="324" viewBox="0 0 930 324" role="img" aria-labelledby="title desc">
+<title id="title">Reconciling evidence across notebooks</title>
+<desc id="desc">Record checks: Source manifest → Match record IDs → Check feature rows and event totals → Alignment audit. Study checks: Participant–task rows → Verify task summaries → Check all three detector thresholds → Study-level summary</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="930" height="324" fill="#fff"/>
+<rect x="12" y="10" width="906" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="465.0" y="43" text-anchor="middle">Reconciling evidence across notebooks</text>
+<text class="heading" x="465.0" y="86" text-anchor="middle">Record checks</text>
+<rect x="31" y="102" width="202" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="132.0" y="140" text-anchor="middle">Source manifest</text>
+<path d="M233 134H255" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="255" y="102" width="210" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="360.0" y="140" text-anchor="middle">Match record IDs</text>
+<path d="M465 134H487" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="487" y="102" width="188" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="581.0" y="129" text-anchor="middle">Check feature rows</text>
+<text x="581.0" y="150" text-anchor="middle">and event totals</text>
+<path d="M675 134H697" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="697" y="102" width="202" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="798.0" y="140" text-anchor="middle">Alignment audit</text>
+<path d="M31 176H899" stroke="#D3D7D9"/>
+<text class="heading" x="465.0" y="214" text-anchor="middle">Study checks</text>
+<rect x="31" y="230" width="202" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="132.0" y="268" text-anchor="middle">Participant–task rows</text>
+<path d="M233 262H255" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="255" y="230" width="210" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="360.0" y="268" text-anchor="middle">Verify task summaries</text>
+<path d="M465 262H487" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="487" y="230" width="188" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="581.0" y="257" text-anchor="middle">Check all three</text>
+<text x="581.0" y="278" text-anchor="middle">detector thresholds</text>
+<path d="M675 262H697" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="697" y="230" width="202" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="798.0" y="268" text-anchor="middle">Study-level summary</text>
+</svg>

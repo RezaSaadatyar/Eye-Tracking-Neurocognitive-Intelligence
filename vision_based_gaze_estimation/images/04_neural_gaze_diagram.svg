@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="887" height="324" viewBox="0 0 887 324" role="img" aria-labelledby="title desc">
+<title id="title">Regressing gaze from grayscale eye crops</title>
+<desc id="desc">Small CNN: One input channel → 3 convolution blocks 16, 32, 64 channels → Pool to 2 × 3 flatten to 384 → Linear 64 → 3 direction output. ResNet-18: Pretrained RGB filters → Average input weights across RGB channels → Residual backbone global pooling → Replace head 3 components</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="887" height="324" fill="#fff"/>
+<rect x="12" y="10" width="863" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="443.5" y="43" text-anchor="middle">Regressing gaze from grayscale eye crops</text>
+<text class="heading" x="443.5" y="86" text-anchor="middle">Small CNN</text>
+<rect x="31" y="102" width="205" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="133.5" y="140" text-anchor="middle">One input channel</text>
+<path d="M236 134H258" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="258" y="102" width="211" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="363.5" y="129" text-anchor="middle">3 convolution blocks</text>
+<text x="363.5" y="150" text-anchor="middle">16, 32, 64 channels</text>
+<path d="M469 134H491" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="491" y="102" width="183" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="582.5" y="129" text-anchor="middle">Pool to 2 × 3</text>
+<text x="582.5" y="150" text-anchor="middle">flatten to 384</text>
+<path d="M674 134H696" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="696" y="102" width="160" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="776.0" y="129" text-anchor="middle">Linear 64 → 3</text>
+<text x="776.0" y="150" text-anchor="middle">direction output</text>
+<path d="M31 176H856" stroke="#D3D7D9"/>
+<text class="heading" x="443.5" y="214" text-anchor="middle">ResNet-18</text>
+<rect x="31" y="230" width="205" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="133.5" y="268" text-anchor="middle">Pretrained RGB filters</text>
+<path d="M236 262H258" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="258" y="230" width="211" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="363.5" y="257" text-anchor="middle">Average input weights</text>
+<text x="363.5" y="278" text-anchor="middle">across RGB channels</text>
+<path d="M469 262H491" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="491" y="230" width="183" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="582.5" y="257" text-anchor="middle">Residual backbone</text>
+<text x="582.5" y="278" text-anchor="middle">global pooling</text>
+<path d="M674 262H696" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="696" y="230" width="160" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="776.0" y="257" text-anchor="middle">Replace head</text>
+<text x="776.0" y="278" text-anchor="middle">3 components</text>
+</svg>

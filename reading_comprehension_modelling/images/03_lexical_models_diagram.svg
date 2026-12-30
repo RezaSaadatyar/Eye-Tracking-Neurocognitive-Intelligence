@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="873" height="324" viewBox="0 0 873 324" role="img" aria-labelledby="title desc">
+<title id="title">Scalar and lexical prediction paths</title>
+<desc id="desc">Scalar features: Gaze, text or both → Training-only preprocessing → Logistic regression, forest or XGBoost → Correctness score. Lexical features: Paragraph text → Unigram and bigram TF-IDF → Add static text optionally add gaze → Logistic regression correctness score</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="873" height="324" fill="#fff"/>
+<rect x="12" y="10" width="849" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="436.5" y="43" text-anchor="middle">Scalar and lexical prediction paths</text>
+<text class="heading" x="436.5" y="86" text-anchor="middle">Scalar features</text>
+<rect x="31" y="102" width="177" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="119.5" y="140" text-anchor="middle">Gaze, text or both</text>
+<path d="M208 134H230" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="230" y="102" width="198" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="329.0" y="129" text-anchor="middle">Training-only</text>
+<text x="329.0" y="150" text-anchor="middle">preprocessing</text>
+<path d="M428 134H450" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="450" y="102" width="189" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="544.5" y="129" text-anchor="middle">Logistic regression,</text>
+<text x="544.5" y="150" text-anchor="middle">forest or XGBoost</text>
+<path d="M639 134H661" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="661" y="102" width="181" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="751.5" y="140" text-anchor="middle">Correctness score</text>
+<path d="M31 176H842" stroke="#D3D7D9"/>
+<text class="heading" x="436.5" y="214" text-anchor="middle">Lexical features</text>
+<rect x="31" y="230" width="177" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="119.5" y="268" text-anchor="middle">Paragraph text</text>
+<path d="M208 262H230" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="230" y="230" width="198" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="329.0" y="257" text-anchor="middle">Unigram and bigram</text>
+<text x="329.0" y="278" text-anchor="middle">TF-IDF</text>
+<path d="M428 262H450" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="450" y="230" width="189" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="544.5" y="257" text-anchor="middle">Add static text</text>
+<text x="544.5" y="278" text-anchor="middle">optionally add gaze</text>
+<path d="M639 262H661" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="661" y="230" width="181" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="751.5" y="257" text-anchor="middle">Logistic regression</text>
+<text x="751.5" y="278" text-anchor="middle">correctness score</text>
+</svg>

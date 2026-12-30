@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="903" height="324" viewBox="0 0 903 324" role="img" aria-labelledby="title desc">
+<title id="title">Selecting a classifier without Test feedback</title>
+<desc id="desc">Development: 10 candidate models → Validation Macro F1 → Resolve ties by balance then fixed priority → Freeze selection. Test: 4 held-out people → 160 paired windows → Score NR vs TSR → Participant-level uncertainty</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="903" height="324" fill="#fff"/>
+<rect x="12" y="10" width="879" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="451.5" y="43" text-anchor="middle">Selecting a classifier without Test feedback</text>
+<text class="heading" x="451.5" y="86" text-anchor="middle">Development</text>
+<rect x="31" y="102" width="200" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="131.0" y="140" text-anchor="middle">10 candidate models</text>
+<path d="M231 134H253" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="253" y="102" width="192" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="349.0" y="140" text-anchor="middle">Validation Macro F1</text>
+<path d="M445 134H467" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="467" y="102" width="221" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="577.5" y="129" text-anchor="middle">Resolve ties by balance</text>
+<text x="577.5" y="150" text-anchor="middle">then fixed priority</text>
+<path d="M688 134H710" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="710" y="102" width="162" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="791.0" y="140" text-anchor="middle">Freeze selection</text>
+<path d="M31 176H872" stroke="#D3D7D9"/>
+<text class="heading" x="451.5" y="214" text-anchor="middle">Test</text>
+<rect x="31" y="230" width="200" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="131.0" y="268" text-anchor="middle">4 held-out people</text>
+<path d="M231 262H253" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="253" y="230" width="192" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="349.0" y="268" text-anchor="middle">160 paired windows</text>
+<path d="M445 262H467" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="467" y="230" width="221" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="577.5" y="268" text-anchor="middle">Score NR vs TSR</text>
+<path d="M688 262H710" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="710" y="230" width="162" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="791.0" y="257" text-anchor="middle">Participant-level</text>
+<text x="791.0" y="278" text-anchor="middle">uncertainty</text>
+</svg>

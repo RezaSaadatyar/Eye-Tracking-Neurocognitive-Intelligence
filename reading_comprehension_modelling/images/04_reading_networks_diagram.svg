@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="452" viewBox="0 0 853 452" role="img" aria-labelledby="title desc">
+<title id="title">Seven neural predictors of answer correctness</title>
+<desc id="desc">Gaze only: Fixation sequence → CNN, GRU or Transformer → Masked mean 32 features → MLP → one logit. Gaze and text: Same encoder choices → Masked mean → Concatenate static paragraph features → MLP → one logit. Text only: Static text features → Linear to 32 → ReLU + dropout 0.1 → Linear to one logit</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="853" height="452" fill="#fff"/>
+<rect x="12" y="10" width="829" height="432" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="426.5" y="43" text-anchor="middle">Seven neural predictors of answer correctness</text>
+<text class="heading" x="426.5" y="86" text-anchor="middle">Gaze only</text>
+<rect x="31" y="102" width="213" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="137.5" y="140" text-anchor="middle">Fixation sequence</text>
+<path d="M244 134H266" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="266" y="102" width="145" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="338.5" y="129" text-anchor="middle">CNN, GRU or</text>
+<text x="338.5" y="150" text-anchor="middle">Transformer</text>
+<path d="M411 134H433" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="433" y="102" width="189" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="527.5" y="129" text-anchor="middle">Masked mean</text>
+<text x="527.5" y="150" text-anchor="middle">32 features</text>
+<path d="M622 134H644" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="644" y="102" width="178" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="733.0" y="140" text-anchor="middle">MLP → one logit</text>
+<path d="M31 176H822" stroke="#D3D7D9"/>
+<text class="heading" x="426.5" y="214" text-anchor="middle">Gaze and text</text>
+<rect x="31" y="230" width="213" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="137.5" y="268" text-anchor="middle">Same encoder choices</text>
+<path d="M244 262H266" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="266" y="230" width="145" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="338.5" y="268" text-anchor="middle">Masked mean</text>
+<path d="M411 262H433" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="433" y="230" width="189" height="64" rx="5" fill="#FBE1AE" stroke="#888" stroke-width="1.4"/>
+<text x="527.5" y="257" text-anchor="middle">Concatenate static</text>
+<text x="527.5" y="278" text-anchor="middle">paragraph features</text>
+<path d="M622 262H644" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="644" y="230" width="178" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="733.0" y="268" text-anchor="middle">MLP → one logit</text>
+<path d="M31 304H822" stroke="#D3D7D9"/>
+<text class="heading" x="426.5" y="342" text-anchor="middle">Text only</text>
+<rect x="31" y="358" width="213" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="137.5" y="396" text-anchor="middle">Static text features</text>
+<path d="M244 390H266" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="266" y="358" width="145" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="338.5" y="396" text-anchor="middle">Linear to 32</text>
+<path d="M411 390H433" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="433" y="358" width="189" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="527.5" y="396" text-anchor="middle">ReLU + dropout 0.1</text>
+<path d="M622 390H644" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="644" y="358" width="178" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="733.0" y="396" text-anchor="middle">Linear to one logit</text>
+</svg>

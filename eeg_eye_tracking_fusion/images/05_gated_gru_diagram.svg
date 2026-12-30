@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="324" viewBox="0 0 906 324" role="img" aria-labelledby="title desc">
+<title id="title">Reading-task classification over six time bins</title>
+<desc id="desc">Single modality: EEG or gaze 6 bins × 4 features → GRU, width 16 → Last hidden state → Dropout + linear 2 logits. Gated fusion: Separate linear maps and tanh → a, b → Sigmoid gate g from concatenated a, b → Mix per bin g × a + (1 − g) × b → GRU → last state dropout + linear</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="906" height="324" fill="#fff"/>
+<rect x="12" y="10" width="882" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="453.0" y="43" text-anchor="middle">Reading-task classification over six time bins</text>
+<text class="heading" x="453.0" y="86" text-anchor="middle">Single modality</text>
+<rect x="31" y="102" width="204" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="133.0" y="129" text-anchor="middle">EEG or gaze</text>
+<text x="133.0" y="150" text-anchor="middle">6 bins × 4 features</text>
+<path d="M235 134H257" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="257" y="102" width="219" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="366.5" y="140" text-anchor="middle">GRU, width 16</text>
+<path d="M476 134H498" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="498" y="102" width="189" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="592.5" y="140" text-anchor="middle">Last hidden state</text>
+<path d="M687 134H709" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="709" y="102" width="166" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="792.0" y="129" text-anchor="middle">Dropout + linear</text>
+<text x="792.0" y="150" text-anchor="middle">2 logits</text>
+<path d="M31 176H875" stroke="#D3D7D9"/>
+<text class="heading" x="453.0" y="214" text-anchor="middle">Gated fusion</text>
+<rect x="31" y="230" width="204" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="133.0" y="257" text-anchor="middle">Separate linear maps</text>
+<text x="133.0" y="278" text-anchor="middle">and tanh → a, b</text>
+<path d="M235 262H257" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="257" y="230" width="219" height="64" rx="5" fill="#FBE1AE" stroke="#888" stroke-width="1.4"/>
+<text x="366.5" y="257" text-anchor="middle">Sigmoid gate g</text>
+<text x="366.5" y="278" text-anchor="middle">from concatenated a, b</text>
+<path d="M476 262H498" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="498" y="230" width="189" height="64" rx="5" fill="#FBE1AE" stroke="#888" stroke-width="1.4"/>
+<text x="592.5" y="257" text-anchor="middle">Mix per bin</text>
+<text x="592.5" y="278" text-anchor="middle">g × a + (1 − g) × b</text>
+<path d="M687 262H709" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="709" y="230" width="166" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="792.0" y="257" text-anchor="middle">GRU → last state</text>
+<text x="792.0" y="278" text-anchor="middle">dropout + linear</text>
+</svg>

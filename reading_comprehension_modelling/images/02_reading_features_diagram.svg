@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="917" height="324" viewBox="0 0 917 324" role="img" aria-labelledby="title desc">
+<title id="title">Pre-answer features for one reading trial</title>
+<desc id="desc">Gaze: Valid fixations → Durations and positions → Aggregate within trial → 10 gaze predictors. Text: Paragraph identity → Static text descriptors → Match to trial key → 4 text predictors</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="917" height="324" fill="#fff"/>
+<rect x="12" y="10" width="893" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="458.5" y="43" text-anchor="middle">Pre-answer features for one reading trial</text>
+<text class="heading" x="458.5" y="86" text-anchor="middle">Gaze</text>
+<rect x="31" y="102" width="180" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="121.0" y="140" text-anchor="middle">Valid fixations</text>
+<path d="M211 134H233" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="233" y="102" width="222" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="344.0" y="140" text-anchor="middle">Durations and positions</text>
+<path d="M455 134H477" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="477" y="102" width="206" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="580.0" y="140" text-anchor="middle">Aggregate within trial</text>
+<path d="M683 134H705" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="705" y="102" width="181" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="795.5" y="140" text-anchor="middle">10 gaze predictors</text>
+<path d="M31 176H886" stroke="#D3D7D9"/>
+<text class="heading" x="458.5" y="214" text-anchor="middle">Text</text>
+<rect x="31" y="230" width="180" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="121.0" y="268" text-anchor="middle">Paragraph identity</text>
+<path d="M211 262H233" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="233" y="230" width="222" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="344.0" y="268" text-anchor="middle">Static text descriptors</text>
+<path d="M455 262H477" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="477" y="230" width="206" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="580.0" y="268" text-anchor="middle">Match to trial key</text>
+<path d="M683 262H705" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="705" y="230" width="181" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="795.5" y="268" text-anchor="middle">4 text predictors</text>
+</svg>

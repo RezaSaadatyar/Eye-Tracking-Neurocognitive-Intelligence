@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="939" height="324" viewBox="0 0 939 324" role="img" aria-labelledby="title desc">
+<title id="title">Gaze preprocessing within uninterrupted runs</title>
+<desc id="desc">Position: Valid x and y ordered timestamps → Split at gaps and invalid samples → Centred median 5 samples per run → Smoothed x and y in degrees. Velocity: Consecutive positions within a run → Euclidean distance in visual degrees → Divide by elapsed time positive seconds only → Speed in dva/s keep breaks missing</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="939" height="324" fill="#fff"/>
+<rect x="12" y="10" width="915" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="469.5" y="43" text-anchor="middle">Gaze preprocessing within uninterrupted runs</text>
+<text class="heading" x="469.5" y="86" text-anchor="middle">Position</text>
+<rect x="31" y="102" width="207" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="134.5" y="129" text-anchor="middle">Valid x and y</text>
+<text x="134.5" y="150" text-anchor="middle">ordered timestamps</text>
+<path d="M238 134H260" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="260" y="102" width="192" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="356.0" y="129" text-anchor="middle">Split at gaps</text>
+<text x="356.0" y="150" text-anchor="middle">and invalid samples</text>
+<path d="M452 134H474" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="474" y="102" width="216" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="582.0" y="129" text-anchor="middle">Centred median</text>
+<text x="582.0" y="150" text-anchor="middle">5 samples per run</text>
+<path d="M690 134H712" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="712" y="102" width="196" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="810.0" y="129" text-anchor="middle">Smoothed x and y</text>
+<text x="810.0" y="150" text-anchor="middle">in degrees</text>
+<path d="M31 176H908" stroke="#D3D7D9"/>
+<text class="heading" x="469.5" y="214" text-anchor="middle">Velocity</text>
+<rect x="31" y="230" width="207" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="134.5" y="257" text-anchor="middle">Consecutive positions</text>
+<text x="134.5" y="278" text-anchor="middle">within a run</text>
+<path d="M238 262H260" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="260" y="230" width="192" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="356.0" y="257" text-anchor="middle">Euclidean distance</text>
+<text x="356.0" y="278" text-anchor="middle">in visual degrees</text>
+<path d="M452 262H474" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="474" y="230" width="216" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="582.0" y="257" text-anchor="middle">Divide by elapsed time</text>
+<text x="582.0" y="278" text-anchor="middle">positive seconds only</text>
+<path d="M690 262H712" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="712" y="230" width="196" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="810.0" y="257" text-anchor="middle">Speed in dva/s</text>
+<text x="810.0" y="278" text-anchor="middle">keep breaks missing</text>
+</svg>

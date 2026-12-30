@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="886" height="324" viewBox="0 0 886 324" role="img" aria-labelledby="title desc">
+<title id="title">Separating model selection from final evaluation</title>
+<desc id="desc">Selection: Saved candidates → Validation records → Rank by Macro F1 → Freeze primary model. Evaluation: Frozen predictions → Held-out records → Group by participant → Inspect task errors</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="886" height="324" fill="#fff"/>
+<rect x="12" y="10" width="862" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="443.0" y="43" text-anchor="middle">Separating model selection from final evaluation</text>
+<text class="heading" x="443.0" y="86" text-anchor="middle">Selection</text>
+<rect x="31" y="102" width="178" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="120.0" y="140" text-anchor="middle">Saved candidates</text>
+<path d="M209 134H231" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="231" y="102" width="176" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="319.0" y="140" text-anchor="middle">Validation records</text>
+<path d="M407 134H429" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="429" y="102" width="197" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="527.5" y="140" text-anchor="middle">Rank by Macro F1</text>
+<path d="M626 134H648" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="648" y="102" width="207" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="751.5" y="140" text-anchor="middle">Freeze primary model</text>
+<path d="M31 176H855" stroke="#D3D7D9"/>
+<text class="heading" x="443.0" y="214" text-anchor="middle">Evaluation</text>
+<rect x="31" y="230" width="178" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="120.0" y="268" text-anchor="middle">Frozen predictions</text>
+<path d="M209 262H231" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="231" y="230" width="176" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="319.0" y="268" text-anchor="middle">Held-out records</text>
+<path d="M407 262H429" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="429" y="230" width="197" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="527.5" y="268" text-anchor="middle">Group by participant</text>
+<path d="M626 262H648" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="648" y="230" width="207" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="751.5" y="268" text-anchor="middle">Inspect task errors</text>
+</svg>

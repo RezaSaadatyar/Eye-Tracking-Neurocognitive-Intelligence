@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="324" viewBox="0 0 894 324" role="img" aria-labelledby="title desc">
+<title id="title">Two rules for classifying eye movements</title>
+<desc id="desc">I-VT: Eligible speed in dva/s → Below 30 vs ≥ 30 split contiguous runs → Minimum duration 80 vs 6 ms → Fixation or saccade otherwise unknown. I-DT: Eligible positions x and y → Window of at least 80 ms → Horizontal + vertical range ≤ 1 dva → Fixation intervals retain sample indices</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="894" height="324" fill="#fff"/>
+<rect x="12" y="10" width="870" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="447.0" y="43" text-anchor="middle">Two rules for classifying eye movements</text>
+<text class="heading" x="447.0" y="86" text-anchor="middle">I-VT</text>
+<rect x="31" y="102" width="167" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="114.5" y="129" text-anchor="middle">Eligible speed</text>
+<text x="114.5" y="150" text-anchor="middle">in dva/s</text>
+<path d="M198 134H220" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="220" y="102" width="199" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="319.5" y="129" text-anchor="middle">Below 30 vs ≥ 30</text>
+<text x="319.5" y="150" text-anchor="middle">split contiguous runs</text>
+<path d="M419 134H441" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="441" y="102" width="197" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="539.5" y="129" text-anchor="middle">Minimum duration</text>
+<text x="539.5" y="150" text-anchor="middle">80 vs 6 ms</text>
+<path d="M638 134H660" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="660" y="102" width="203" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="761.5" y="129" text-anchor="middle">Fixation or saccade</text>
+<text x="761.5" y="150" text-anchor="middle">otherwise unknown</text>
+<path d="M31 176H863" stroke="#D3D7D9"/>
+<text class="heading" x="447.0" y="214" text-anchor="middle">I-DT</text>
+<rect x="31" y="230" width="167" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="114.5" y="257" text-anchor="middle">Eligible positions</text>
+<text x="114.5" y="278" text-anchor="middle">x and y</text>
+<path d="M198 262H220" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="220" y="230" width="199" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="319.5" y="257" text-anchor="middle">Window of at least</text>
+<text x="319.5" y="278" text-anchor="middle">80 ms</text>
+<path d="M419 262H441" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="441" y="230" width="197" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="539.5" y="257" text-anchor="middle">Horizontal + vertical</text>
+<text x="539.5" y="278" text-anchor="middle">range ≤ 1 dva</text>
+<path d="M638 262H660" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="660" y="230" width="203" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="761.5" y="257" text-anchor="middle">Fixation intervals</text>
+<text x="761.5" y="278" text-anchor="middle">retain sample indices</text>
+</svg>

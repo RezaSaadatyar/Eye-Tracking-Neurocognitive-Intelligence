@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="905" height="324" viewBox="0 0 905 324" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to combine EEG and gaze</title>
+<desc id="desc">Early fusion: 4 EEG + 4 gaze means → Concatenate features → Logistic regression → Task probabilities. Late fusion: Separate EEG and gaze feature vectors → Fit each classifier independently → Average matched class probabilities → Task probabilities</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="905" height="324" fill="#fff"/>
+<rect x="12" y="10" width="881" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="452.5" y="43" text-anchor="middle">Two ways to combine EEG and gaze</text>
+<text class="heading" x="452.5" y="86" text-anchor="middle">Early fusion</text>
+<rect x="31" y="102" width="221" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="141.5" y="140" text-anchor="middle">4 EEG + 4 gaze means</text>
+<path d="M252 134H274" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="274" y="102" width="205" height="64" rx="5" fill="#FBE1AE" stroke="#888" stroke-width="1.4"/>
+<text x="376.5" y="140" text-anchor="middle">Concatenate features</text>
+<path d="M479 134H501" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="501" y="102" width="181" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="591.5" y="140" text-anchor="middle">Logistic regression</text>
+<path d="M682 134H704" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="704" y="102" width="170" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="789.0" y="140" text-anchor="middle">Task probabilities</text>
+<path d="M31 176H874" stroke="#D3D7D9"/>
+<text class="heading" x="452.5" y="214" text-anchor="middle">Late fusion</text>
+<rect x="31" y="230" width="221" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="141.5" y="257" text-anchor="middle">Separate EEG and gaze</text>
+<text x="141.5" y="278" text-anchor="middle">feature vectors</text>
+<path d="M252 262H274" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="274" y="230" width="205" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="376.5" y="257" text-anchor="middle">Fit each classifier</text>
+<text x="376.5" y="278" text-anchor="middle">independently</text>
+<path d="M479 262H501" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="501" y="230" width="181" height="64" rx="5" fill="#FBE1AE" stroke="#888" stroke-width="1.4"/>
+<text x="591.5" y="257" text-anchor="middle">Average matched</text>
+<text x="591.5" y="278" text-anchor="middle">class probabilities</text>
+<path d="M682 262H704" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="704" y="230" width="170" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="789.0" y="268" text-anchor="middle">Task probabilities</text>
+</svg>

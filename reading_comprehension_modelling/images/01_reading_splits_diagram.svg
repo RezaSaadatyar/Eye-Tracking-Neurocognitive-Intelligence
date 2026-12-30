@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="324" viewBox="0 0 865 324" role="img" aria-labelledby="title desc">
+<title id="title">Two tests of reading comprehension</title>
+<desc id="desc">Protocol A: Eligible trials → Within each batch split participants → Separate people across all roles → Test on new readers. Protocol B: Eligible trials → Reserve final batch and its readers → Split remaining people for development → Test on new readers and held-out batch</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="865" height="324" fill="#fff"/>
+<rect x="12" y="10" width="841" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="432.5" y="43" text-anchor="middle">Two tests of reading comprehension</text>
+<text class="heading" x="432.5" y="86" text-anchor="middle">Protocol A</text>
+<rect x="31" y="102" width="145" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="103.5" y="140" text-anchor="middle">Eligible trials</text>
+<path d="M176 134H198" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="198" y="102" width="186" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="291.0" y="129" text-anchor="middle">Within each batch</text>
+<text x="291.0" y="150" text-anchor="middle">split participants</text>
+<path d="M384 134H406" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="406" y="102" width="213" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="512.5" y="129" text-anchor="middle">Separate people</text>
+<text x="512.5" y="150" text-anchor="middle">across all roles</text>
+<path d="M619 134H641" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="641" y="102" width="193" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="737.5" y="140" text-anchor="middle">Test on new readers</text>
+<path d="M31 176H834" stroke="#D3D7D9"/>
+<text class="heading" x="432.5" y="214" text-anchor="middle">Protocol B</text>
+<rect x="31" y="230" width="145" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="103.5" y="268" text-anchor="middle">Eligible trials</text>
+<path d="M176 262H198" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="198" y="230" width="186" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="291.0" y="257" text-anchor="middle">Reserve final batch</text>
+<text x="291.0" y="278" text-anchor="middle">and its readers</text>
+<path d="M384 262H406" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="406" y="230" width="213" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="512.5" y="257" text-anchor="middle">Split remaining people</text>
+<text x="512.5" y="278" text-anchor="middle">for development</text>
+<path d="M619 262H641" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="641" y="230" width="193" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="737.5" y="257" text-anchor="middle">Test on new readers</text>
+<text x="737.5" y="278" text-anchor="middle">and held-out batch</text>
+</svg>

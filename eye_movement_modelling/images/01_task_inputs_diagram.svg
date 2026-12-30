@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="961" height="324" viewBox="0 0 961 324" role="img" aria-labelledby="title desc">
+<title id="title">Two representations of the same recordings</title>
+<desc id="desc">Record branch: GazeBase tasks → Group by participant → Extract record features → Classical models. Sequence branch: Same split assignments → Build temporal windows → Fit scaling on Train → Temporal models</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="961" height="324" fill="#fff"/>
+<rect x="12" y="10" width="937" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="480.5" y="43" text-anchor="middle">Two representations of the same recordings</text>
+<text class="heading" x="480.5" y="86" text-anchor="middle">Record branch</text>
+<rect x="31" y="102" width="223" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="142.5" y="140" text-anchor="middle">GazeBase tasks</text>
+<path d="M254 134H276" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="276" y="102" width="224" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="388.0" y="140" text-anchor="middle">Group by participant</text>
+<path d="M500 134H522" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="522" y="102" width="217" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="630.5" y="140" text-anchor="middle">Extract record features</text>
+<path d="M739 134H761" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="761" y="102" width="169" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="845.5" y="140" text-anchor="middle">Classical models</text>
+<path d="M31 176H930" stroke="#D3D7D9"/>
+<text class="heading" x="480.5" y="214" text-anchor="middle">Sequence branch</text>
+<rect x="31" y="230" width="223" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="142.5" y="268" text-anchor="middle">Same split assignments</text>
+<path d="M254 262H276" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="276" y="230" width="224" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="388.0" y="268" text-anchor="middle">Build temporal windows</text>
+<path d="M500 262H522" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="522" y="230" width="217" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="630.5" y="268" text-anchor="middle">Fit scaling on Train</text>
+<path d="M739 262H761" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="761" y="230" width="169" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="845.5" y="268" text-anchor="middle">Temporal models</text>
+</svg>

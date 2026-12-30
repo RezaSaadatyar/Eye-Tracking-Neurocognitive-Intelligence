@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="865" height="324" viewBox="0 0 865 324" role="img" aria-labelledby="title desc">
+<title id="title">Classical gaze-direction estimation</title>
+<desc id="desc">Mean reference: Training directions → Average vectors → Normalise mean → Constant direction. HOG + Ridge: Eye crop → 360 HOG features → Standardise and fit 3 Ridge outputs → Normalise prediction to unit length</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="865" height="324" fill="#fff"/>
+<rect x="12" y="10" width="841" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="432.5" y="43" text-anchor="middle">Classical gaze-direction estimation</text>
+<text class="heading" x="432.5" y="86" text-anchor="middle">Mean reference</text>
+<rect x="31" y="102" width="179" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="120.5" y="140" text-anchor="middle">Training directions</text>
+<path d="M210 134H232" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="232" y="102" width="176" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="320.0" y="140" text-anchor="middle">Average vectors</text>
+<path d="M408 134H430" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="430" y="102" width="184" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="522.0" y="140" text-anchor="middle">Normalise mean</text>
+<path d="M614 134H636" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="636" y="102" width="198" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="735.0" y="140" text-anchor="middle">Constant direction</text>
+<path d="M31 176H834" stroke="#D3D7D9"/>
+<text class="heading" x="432.5" y="214" text-anchor="middle">HOG + Ridge</text>
+<rect x="31" y="230" width="179" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="120.5" y="268" text-anchor="middle">Eye crop</text>
+<path d="M210 262H232" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="232" y="230" width="176" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="320.0" y="268" text-anchor="middle">360 HOG features</text>
+<path d="M408 262H430" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="430" y="230" width="184" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="522.0" y="257" text-anchor="middle">Standardise and fit</text>
+<text x="522.0" y="278" text-anchor="middle">3 Ridge outputs</text>
+<path d="M614 262H636" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="636" y="230" width="198" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="735.0" y="257" text-anchor="middle">Normalise prediction</text>
+<text x="735.0" y="278" text-anchor="middle">to unit length</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="975" height="324" viewBox="0 0 975 324" role="img" aria-labelledby="title desc">
+<title id="title">Aligning EEG and EyeLink in recording time</title>
+<desc id="desc">Time base: EEG and gaze samples → Nominal 500 Hz clocks → Apply EyeLink StartTime offset → Common time interval. Windowing: Common interval → Non-overlapping 12-second windows → Keep up to 20 per run → Paired window IDs with task and split</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="8.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#303030"/></marker></defs>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;font-size:16px;fill:#222}.heading{font-size:19px;font-weight:700}</style>
+<rect width="975" height="324" fill="#fff"/>
+<rect x="12" y="10" width="951" height="304" rx="5" fill="none" stroke="#888" stroke-width="1.4"/>
+<text class="heading" x="487.5" y="43" text-anchor="middle">Aligning EEG and EyeLink in recording time</text>
+<text class="heading" x="487.5" y="86" text-anchor="middle">Time base</text>
+<rect x="31" y="102" width="215" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="138.5" y="140" text-anchor="middle">EEG and gaze samples</text>
+<path d="M246 134H268" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="268" y="102" width="214" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="375.0" y="140" text-anchor="middle">Nominal 500 Hz clocks</text>
+<path d="M482 134H504" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="504" y="102" width="207" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="607.5" y="129" text-anchor="middle">Apply EyeLink</text>
+<text x="607.5" y="150" text-anchor="middle">StartTime offset</text>
+<path d="M711 134H733" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="733" y="102" width="211" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="838.5" y="140" text-anchor="middle">Common time interval</text>
+<path d="M31 176H944" stroke="#D3D7D9"/>
+<text class="heading" x="487.5" y="214" text-anchor="middle">Windowing</text>
+<rect x="31" y="230" width="215" height="64" rx="5" fill="#F1F1F1" stroke="#888" stroke-width="1.4"/>
+<text x="138.5" y="268" text-anchor="middle">Common interval</text>
+<path d="M246 262H268" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="268" y="230" width="214" height="64" rx="5" fill="#F8CCCC" stroke="#888" stroke-width="1.4"/>
+<text x="375.0" y="257" text-anchor="middle">Non-overlapping</text>
+<text x="375.0" y="278" text-anchor="middle">12-second windows</text>
+<path d="M482 262H504" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="504" y="230" width="207" height="64" rx="5" fill="#C3E5F5" stroke="#888" stroke-width="1.4"/>
+<text x="607.5" y="268" text-anchor="middle">Keep up to 20 per run</text>
+<path d="M711 262H733" stroke="#303030" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<rect x="733" y="230" width="211" height="64" rx="5" fill="#DEEEF1" stroke="#888" stroke-width="1.4"/>
+<text x="838.5" y="257" text-anchor="middle">Paired window IDs</text>
+<text x="838.5" y="278" text-anchor="middle">with task and split</text>
+</svg>
